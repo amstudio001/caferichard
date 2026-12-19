@@ -1,0 +1,54 @@
+import type { Category, Page } from './types';
+
+export const categoryKeys: Category[] = [
+  'coffeeBeans',
+  'ground',
+  'filter',
+  'pods',
+  'capsules',
+  'tea',
+  'chocolate',
+  'sweets',
+  'tableware',
+];
+export const categoryImages: Record<Category, string> = {
+  coffeeBeans:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_PerleNoire_1kg_WhiteBG_Square.png?v=1756933537&width=900',
+  ground:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_DK_250g_WhiteBG_Square.png?v=1756933417&width=900',
+  filter:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/files/rooibos-fruits-rouges-bio-x24-lrdc_shopify_1024.png?v=1770301707&width=900',
+  pods: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_Rouge_1kg_WhiteBG_Square.png?v=1756933001&width=900',
+  capsules:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/files/cafes-richard-intense_capsules_shopify_1024.png?v=1770308797&width=900',
+  tea: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/Camomille_WhiteBG.png?v=1756929379&width=900',
+  chocolate:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/collections/looks-cool-lets-add-parisian-cham.png?v=1756313265&width=900',
+  sweets:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/collections/MG_5143_018b3add-faef-4189-8439-d0876c7232eb.jpg?v=1756305190&width=900',
+  tableware:
+    'https://www.cafesrichardgeorgia.com/cdn/shop/collections/426283_boite_capsulenew_intense_nobg.png?v=1764339701&width=900',
+};
+export const businesses = [
+  'cafeRestaurant',
+  'hotel',
+  'bakery',
+  'coffeeShop',
+  'workplace',
+  'healthcare',
+] as const;
+export const pages: Page[] = [
+  'home',
+  'about',
+  'armenia',
+  'story',
+  'international',
+  'retail',
+  'coffee-academy',
+  'coffee',
+  'products',
+  'find-your-coffee',
+  'solutions',
+  'contact',
+  'commitments',
+];
