@@ -448,13 +448,6 @@
   mix-blend-mode: multiply;
   transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.38s ease;
 }
-.coffee-product-card:hover .coffee-product-image img {
-  transform: scale(0.97);
-  opacity: 0.1;
-}
-.coffee-product-card:hover .coffee-product-image {
-  background: #fff;
-}
 .coffee-product-reveal {
   position: absolute;
   inset: 0;
@@ -482,9 +475,18 @@
   font: 400 clamp(26px, 3vw, 40px)/1.08 Georgia, 'Times New Roman', serif;
   letter-spacing: -0.035em;
 }
-.coffee-product-card:hover .coffee-product-reveal {
-  opacity: 1;
-  transform: translateY(0);
+@media (hover: hover) and (pointer: fine) {
+  .coffee-product-card:hover .coffee-product-image img {
+    transform: scale(0.97);
+    opacity: 0.1;
+  }
+  .coffee-product-card:hover .coffee-product-image {
+    background: #fff;
+  }
+  .coffee-product-card:hover .coffee-product-reveal {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 .coffee-product-number {
   position: absolute;

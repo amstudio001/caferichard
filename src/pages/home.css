@@ -468,7 +468,7 @@
 }
 @media (max-width: 650px) {
   .home-hero {
-    top: 98px;
+    top: 72px;
     height: min(520px, calc(70svh - 94px));
     min-height: 430px;
   }
@@ -753,6 +753,19 @@
   filter: none;
 }
 @media (max-width: 650px) {
+  .home-hero {
+    display: flex;
+    align-items: flex-end;
+    height: auto;
+    min-height: min(520px, max(430px, calc(70svh - 94px)));
+    padding: 100px 22px 70px;
+  }
+  .home-hero .hero-copy {
+    position: relative;
+    inset: auto;
+    transform: none;
+    width: 100%;
+  }
   .home-hero-local .hero-media {
     inset: 0;
     width: 100%;
@@ -781,5 +794,29 @@
   .home-hero-local .hero-media {
     max-width: 64%;
     aspect-ratio: 1.15 / 1;
+  }
+}
+
+@media (max-width: 650px) {
+  #main-content .coffee-section,
+  #main-content .equipment-section,
+  #main-content .commit-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 48px 20px;
+  }
+
+  #main-content .coffee-photo,
+  #main-content .equipment-photo,
+  #main-content .commit-section > img {
+    width: 100%;
+    min-width: 0;
+    height: clamp(220px, 65vw, 340px);
+  }
+
+  #main-content .coffee-copy,
+  #main-content .commit-copy {
+    padding-left: 0;
+    border-left: 0;
   }
 }
