@@ -147,8 +147,8 @@ export default function HomePage({
       <section className="coffee-section">
         <div className="coffee-photo">
           <img
-            src="/brand/editorial/coffee-selection.jpg"
-            alt="Cafés Richard coffee and espresso"
+            src="/brand/editorial/coffee-cups.jpg"
+            alt="Cafés Richard coffee served in colourful cups"
             loading="lazy"
           />
         </div>

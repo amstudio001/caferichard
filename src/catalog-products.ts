@@ -20,10 +20,65 @@ export const catalogProducts: CatalogProduct[] = [
     detail: coffee.roast,
   })),
   {
+    category: 'coffeeBeans',
+    name: 'Solela',
+    image: '/brand/catalog/solela.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Coffee beans',
+  },
+  {
+    category: 'coffeeBeans',
+    name: 'Réserve',
+    image: '/brand/catalog/reserve.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Coffee beans',
+  },
+  {
+    category: 'coffeeBeans',
+    name: 'Classique',
+    image: '/brand/catalog/clasique2.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Coffee beans',
+  },
+  {
+    category: 'filter',
+    name: 'DK Richard',
+    image: '/brand/catalog/dk.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Filter coffee',
+  },
+  {
+    category: 'coffeeBeans',
+    name: 'Select',
+    image: '/brand/catalog/select3.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Coffee beans',
+  },
+  {
+    category: 'ground',
+    name: 'Moka Noisette',
+    image: '/brand/catalog/mokanoisette.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Ground coffee',
+  },
+  {
+    category: 'ground',
+    name: 'Hazelnut Moka',
+    image: '/brand/catalog/hazelnutmoka.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Ground coffee',
+  },
+  {
+    category: 'capsules',
+    name: 'Espresso Décaféiné',
+    image: '/brand/catalog/decafeine2.jpg',
+    profile: 'Cafés Richard coffee',
+    detail: 'Decaffeinated espresso',
+  },
+  {
     category: 'ground',
     name: 'Ethiopian Moka',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-12/moka-ethiopie.png.webp?h=23c67ca6&itok=oOCBwDn8',
+    image: '/brand/catalog/moka2.jpg',
     profile: 'Yirgacheffe · Heirloom',
     detail: 'Delicate · Floral · Spicy',
   },
@@ -46,8 +101,7 @@ export const catalogProducts: CatalogProduct[] = [
   {
     category: 'ground',
     name: 'Rouge Richard · Ground',
-    image:
-      'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_Rouge_250g_WhiteBG_Square.png?v=1756933162&width=900',
+    image: '/brand/catalog/rouge.jpg',
     profile: 'Ground coffee · 250 g',
     detail: 'Balanced & aromatic',
   },
@@ -142,8 +196,7 @@ export const catalogProducts: CatalogProduct[] = [
   {
     category: 'capsules',
     name: 'Espresso Velouté N°8',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-11/capsule-cafe-rainforest_3.png.webp?h=23c67ca6&itok=RVYVw5ht',
+    image: '/brand/catalog/veloute.jpg',
     profile: 'Rainforest Alliance certified',
     detail: 'Arabica · Balanced · Slightly tangy',
   },
@@ -182,10 +235,16 @@ export const catalogProducts: CatalogProduct[] = [
   {
     category: 'tea',
     name: 'Jasmin',
-    image:
-      'https://www.cafesrichardgeorgia.com/cdn/shop/files/Jasmin_WhiteBG.png?v=1756931636&width=900',
+    image: '/brand/catalog/jasmine.jpg',
     profile: 'Jasmine green tea',
     detail: 'Box of 40 tea bags',
+  },
+  {
+    category: 'tea',
+    name: 'Thé Noir',
+    image: '/brand/catalog/thenoir.jpg',
+    profile: 'Cafés Richard tea',
+    detail: 'Black tea',
   },
   {
     category: 'tea',
@@ -198,16 +257,14 @@ export const catalogProducts: CatalogProduct[] = [
   {
     category: 'chocolate',
     name: 'Gourmet Richard Chocolate',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2026-11/chocolat-gourmand-richard.png.webp?h=f803f42f&itok=29XBST7R',
+    image: '/brand/catalog/chocolatgourmad.jpg',
     profile: '34% cocoa',
     detail: 'Creamy chocolate drink · 1 kg bag',
   },
   {
     category: 'chocolate',
     name: 'Chocolate Powder Richard',
-    image:
-      'https://www.cafesrichardgeorgia.com/cdn/shop/files/chocolat-en-poudre-1kg.jpg?v=1756222562&width=900',
+    image: '/brand/catalog/chocolatepowder.jpg',
     profile: '40% cocoa',
     detail: 'Hot chocolate powder · 1 kg',
   },

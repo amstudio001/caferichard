@@ -33,9 +33,8 @@ const emptyCopy = {
 const headingCopy = {
   EN: {
     eyebrow: [
-      'The Cafés Richard collection',
       'Signature blends',
-      'Coffee selection',
+      'Ground coffee',
       'Filter collection',
       'Coffee pods',
       'Coffee capsules',
@@ -45,7 +44,6 @@ const headingCopy = {
       'Tableware & accessories',
     ],
     title: [
-      'Coffee, tea & more',
       'Specialty coffees',
       'Ground coffee',
       'Filter coffee',
@@ -56,13 +54,11 @@ const headingCopy = {
       'Little indulgences',
       'The art of serving',
     ],
-    note: 'Product references from Cafés Richard catalogues. Availability in Armenia should be confirmed locally.',
   },
   HY: {
     eyebrow: [
-      'Cafés Richard-ի հավաքածու',
       'Ֆիրմային խառնուրդներ',
-      'Սուրճի ընտրանի',
+      'Աղացած սուրճ',
       'Ֆիլտրով սուրճ',
       'Սուրճի պոդեր',
       'Սուրճի պարկուճներ',
@@ -72,7 +68,6 @@ const headingCopy = {
       'Սպասք և պարագաներ',
     ],
     title: [
-      'Սուրճ, թեյ և ավելին',
       'Հատուկ սուրճեր',
       'Աղացած սուրճ',
       'Ֆիլտրով սուրճ',
@@ -83,13 +78,11 @@ const headingCopy = {
       'Քաղցր պահեր',
       'Մատուցման արվեստը',
     ],
-    note: 'Ապրանքների անվանումները վերցված են Cafés Richard-ի տեսականու ցանկերից։ Հայաստանում առկայությունը պետք է ճշտել տեղում։',
   },
   RU: {
     eyebrow: [
-      'Коллекция Cafés Richard',
       'Фирменные купажи',
-      'Кофейная коллекция',
+      'Молотый кофе',
       'Фильтр-кофе',
       'Кофейные поды',
       'Кофейные капсулы',
@@ -99,7 +92,6 @@ const headingCopy = {
       'Посуда и аксессуары',
     ],
     title: [
-      'Кофе, чай и другое',
       'Особенные сорта кофе',
       'Молотый кофе',
       'Фильтр-кофе',
@@ -110,7 +102,6 @@ const headingCopy = {
       'Небольшие радости',
       'Искусство подачи',
     ],
-    note: 'Позиции взяты из каталогов Cafés Richard. Наличие в Армении нужно уточнять локально.',
   },
 } as const;
 
@@ -170,7 +161,6 @@ export default function CatalogPage({
           <p className="eyebrow">{heading.eyebrow[categoryIndex]}</p>
           <h1>{heading.title[categoryIndex]}</h1>
         </header>
-        <p className="catalog-source-note">{heading.note}</p>
         <nav className="category-tabs" aria-label={t.selectCategory} ref={tabsRef}>
           <span
             className="category-tabs-indicator"
