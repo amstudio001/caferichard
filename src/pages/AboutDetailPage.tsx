@@ -4,10 +4,10 @@ import type { Lang, Page } from '../types';
 import './about-detail.css';
 
 const images: Record<AboutKind, string> = {
-  about: '/brand/coffee-1.webp',
-  international: '/brand/pro-cafe.webp',
-  retail: '/brand/service.webp',
-  'coffee-academy': '/brand/coffee-1.webp',
+  about: '/brand/editorial/cafe-terrace.jpg',
+  international: '/brand/editorial/coffee-table.jpg',
+  retail: '/brand/editorial/cafe-breakfast.jpg',
+  'coffee-academy': '/brand/editorial/barista-pour.jpg',
 };
 
 export default function AboutDetailPage({

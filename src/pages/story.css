@@ -1,7 +1,7 @@
 .story-page {
-  --story-paper: #f2eee5;
-  --story-ink: #351014;
-  --story-rule: #cdbfb0;
+  --story-paper: var(--paper);
+  --story-ink: var(--wine);
+  --story-rule: var(--sand);
   --story-gutter: clamp(22px, 7vw, 125px);
   background: var(--story-paper);
   color: var(--story-ink);
@@ -42,7 +42,7 @@
   margin: 0;
   font-size: clamp(16px, 1.3vw, 21px);
   line-height: 1.6;
-  color: #514039;
+  color: var(--ink);
 }
 .story-heading h1 { grid-row: 2 / 4; }
 .story-layout {
@@ -66,7 +66,7 @@
   flex: 0 0 auto;
   position: relative;
   padding: 12px 0 0;
-  color: #66554a;
+  color: var(--brown);
   text-decoration: none;
   font-weight: 600;
   font-size: clamp(14px, 1.3vw, 21px);
@@ -106,7 +106,7 @@
 .story-entry-image {
   min-width: 0;
   overflow: hidden;
-  background: #e3d9ca;
+  background: var(--paper-mid);
 }
 .story-entry-image img {
   display: block;
@@ -136,11 +136,11 @@
   margin: 0;
   font-size: clamp(16px, 1.35vw, 23px);
   line-height: 1.6;
-  color: #514039;
+  color: var(--ink);
 }
 .story-local {
   background: var(--story-ink);
-  color: #fff8ed;
+  color: var(--paper);
   padding: clamp(36px, 5vw, 90px) var(--story-gutter);
 }
 .story-local h2 {

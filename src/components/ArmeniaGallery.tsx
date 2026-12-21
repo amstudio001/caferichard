@@ -4,16 +4,16 @@ import type { Lang } from '../types';
 
 const photos = [
   '/brand/yerevan/outside.jpg',
-  '/brand/yerevan-posts/window.jpg',
-  '/brand/yerevan-posts/cafe.jpg',
-  '/brand/yerevan-posts/barista.jpg',
-  '/brand/yerevan-posts/details.jpg',
-  '/brand/yerevan-posts/espresso.jpg',
+  '/brand/editorial/cafe-street.jpg',
+  '/brand/editorial/cafe-breakfast-table.jpg',
+  '/brand/editorial/cafe-terrace-table.jpg',
+  '/brand/editorial/coffee-cups.jpg',
+  '/brand/editorial/espresso-pour.jpg',
 ];
 const labels = {
-  EN: { title: 'Café gallery', close: 'Close gallery', previous: 'Previous photo', next: 'Next photo', open: 'View photo', captions: ['The café entrance', 'The café window', 'Inside the café', 'The barista', 'Café details', 'Preparing espresso'] },
-  HY: { title: 'Սրճարանի պատկերասրահ', close: 'Փակել պատկերասրահը', previous: 'Նախորդ լուսանկարը', next: 'Հաջորդ լուսանկարը', open: 'Դիտել լուսանկարը', captions: ['Սրճարանի մուտքը', 'Սրճարանի ցուցափեղկը', 'Սրճարանի ներսում', 'Բարիստան', 'Սրճարանի մանրամասները', 'Էսպրեսոյի պատրաստում'] },
-  RU: { title: 'Галерея кафе', close: 'Закрыть галерею', previous: 'Предыдущее фото', next: 'Следующее фото', open: 'Посмотреть фото', captions: ['Вход в кафе', 'Витрина кафе', 'Внутри кафе', 'Бариста', 'Детали кафе', 'Приготовление эспрессо'] },
+  EN: { title: 'Café gallery', close: 'Close gallery', previous: 'Previous photo', next: 'Next photo', open: 'View photo', captions: ['The café entrance', 'A café visit', 'Coffee and breakfast', 'At the café terrace', 'Coffee cups', 'Latte preparation'] },
+  HY: { title: 'Սրճարանի պատկերասրահ', close: 'Փակել պատկերասրահը', previous: 'Նախորդ լուսանկարը', next: 'Հաջորդ լուսանկարը', open: 'Դիտել լուսանկարը', captions: ['Սրճարանի մուտքը', 'Այց սրճարան', 'Սուրճ և նախաճաշ', 'Սրճարանի բացօթյա հատվածում', 'Սուրճի բաժակներ', 'Լատտեի պատրաստում'] },
+  RU: { title: 'Галерея кафе', close: 'Закрыть галерею', previous: 'Предыдущее фото', next: 'Следующее фото', open: 'Посмотреть фото', captions: ['Вход в кафе', 'В кафе', 'Кофе и завтрак', 'Летняя терраса', 'Чашки кофе', 'Приготовление латте'] },
 };
 
 export default function ArmeniaGallery({ lang }: { lang: Lang }) {

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
+import './fonts.css';
 import './style.css';
 
 import type { Category, Lang, Page } from './types';
@@ -271,7 +272,7 @@ function App() {
       className={`site-header ${mobileMenuOpen ? 'is-mobile-menu-open' : ''} ${mobileMenuClosing ? 'is-mobile-menu-closing' : ''}`}
     >
       <button className="brand" aria-label="Cafés Richard home" onClick={() => go('home')}>
-        <img src="/brand/logo-cafes-richard.png" alt="Cafés Richard — Maison Richard, 1892" />
+        <img src="/brand/logos/logo-cafes-richard.png" alt="Cafés Richard — Maison Richard, 1892" />
       </button>
       <nav className="primary-nav" aria-label="Main navigation">
         {navGroup(
@@ -281,17 +282,15 @@ function App() {
             <section className="mega-businesses">
               <h2>{t.forBusiness}</h2>
               <div className="mega-business-grid">
-                {businesses.slice(0, 6).map((key, index) => (
+                {businesses.map((key, index) => (
                   <button className="mega-image-link" key={key} onClick={() => openBusiness(key)}>
                     <img
                       src={
                         [
-                          '/brand/pro-cafe.webp',
-                          '/brand/hotel.webp',
-                          '/brand/bakery.webp',
-                          '/brand/pro-cafe.webp',
-                          '/brand/service.webp',
-                          '/brand/bakery.webp',
+                          '/brand/solutions/pro-cafe.webp',
+                          '/brand/solutions/hotel.webp',
+                          '/brand/collection/coffee-1.webp',
+                          '/brand/solutions/equipment.webp',
                         ][index]
                       }
                       alt=""

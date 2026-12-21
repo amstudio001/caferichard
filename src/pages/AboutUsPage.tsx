@@ -27,7 +27,7 @@ export default function AboutUsPage({ lang, onNavigate, onCareer }: {
           <p className="about-intro">{labels.intro}</p>
         </div>
         <div className="about-hero-image">
-          <img src="/brand/service.webp" alt="" fetchPriority="high" />
+          <img src="/brand/editorial/cafe-street.jpg" alt="Cafés Richard café terrace" fetchPriority="high" />
         </div>
       </section>
       <section className="about-approach">

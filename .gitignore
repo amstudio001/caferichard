@@ -6,3 +6,6 @@ build/
 .env
 .env.*
 !.env.example
+
+# Original photos are kept locally; optimized copies live in public/brand/editorial.
+/assets/new-photos/

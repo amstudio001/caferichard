@@ -70,7 +70,7 @@ export function SiteFooter({
       <div className="editorial-footer-inner">
         <div className="editorial-footer-brand-row">
           <button className="editorial-footer-brand" onClick={() => go('home')} aria-label={`Cafés Richard · ${copy.home}`}>
-            <img src="/brand/logo-footer.png" alt="Cafés Richard" />
+            <img src="/brand/logos/logo-footer.png" alt="Cafés Richard" />
           </button>
           <div className="editorial-footer-social">
             <a href={contactDetails.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">

@@ -30,7 +30,7 @@ const labels = {
     name: 'Your name',
   },
   HY: {
-    intro: 'Կապվեք Cafés Richard-ի հետ Երևանում։',
+    intro: 'Կապ հաստատեք Երևանում գործող Cafés Richard-ի թիմի հետ։',
     phone: 'Սրճարանի հեռախոս',
     address: 'Սրճարանի հասցե',
     street: 'Հայաստան, Երևան, Աբովյան 13',

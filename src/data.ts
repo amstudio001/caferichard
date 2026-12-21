@@ -32,10 +32,8 @@ export const categoryImages: Record<Category, string> = {
 export const businesses = [
   'cafeRestaurant',
   'hotel',
-  'bakery',
   'coffeeShop',
   'workplace',
-  'healthcare',
 ] as const;
 export const pages: Page[] = [
   'home',

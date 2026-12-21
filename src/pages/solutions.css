@@ -24,7 +24,7 @@
 }
 .solutions-intro-copy {
   padding-bottom: 4px;
-  color: #4e3c34;
+  color: var(--ink);
   font-size: 16px;
   line-height: 1.75;
 }
@@ -57,7 +57,7 @@
   min-height: 380px;
   position: relative;
   overflow: hidden;
-  background: #410008;
+  background: var(--wine);
 }
 .solution-row-image::after {
   content: '';

@@ -1,7 +1,7 @@
 .commitments-page {
-  --commit-paper: #f2eee5;
-  --commit-ink: #351014;
-  --commit-rule: #c9b9a7;
+  --commit-paper: var(--paper);
+  --commit-ink: var(--wine);
+  --commit-rule: var(--sand);
   background: var(--commit-paper);
   color: var(--commit-ink);
 }
@@ -41,7 +41,7 @@
 .commitments-local p {
   font-size: clamp(16px, 1.25vw, 20px);
   line-height: 1.65;
-  color: #514039;
+  color: var(--ink);
 }
 .commitments-intro {
   margin: 22px 0 30px;
@@ -144,7 +144,7 @@
 }
 .commitments-local {
   padding: clamp(36px, 5vw, 80px) clamp(22px, 7vw, 120px);
-  background: #e7ddcf;
+  background: var(--paper-mid);
   display: flex;
   align-items: center;
   justify-content: space-between;

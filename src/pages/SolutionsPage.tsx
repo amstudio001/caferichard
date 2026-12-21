@@ -4,13 +4,10 @@ import type { Translations } from '../types';
 import './solutions.css';
 
 const businessImages = [
-  '/brand/pro-cafe.webp',
-  '/brand/hotel.webp',
-  '/brand/bakery.webp',
-  '/brand/equipment.webp',
-  '/brand/service.webp',
-  '/brand/hero-poster.webp',
-  '/brand/coffee-1.webp',
+  '/brand/solutions/pro-cafe.webp',
+  '/brand/solutions/hotel.webp',
+  '/brand/collection/coffee-1.webp',
+  '/brand/solutions/equipment.webp',
 ];
 
 type Props = {

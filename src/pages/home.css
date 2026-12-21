@@ -5,10 +5,10 @@
   height: min(760px, calc(100svh - 88px));
   min-height: 510px;
   position: sticky;
-  top: 88px;
+  top: var(--site-header-height, 88px);
   z-index: 0;
   overflow: hidden;
-  background: #5b4632;
+  background: var(--brown-dark);
 }
 .hero-media {
   position: absolute;
@@ -26,17 +26,17 @@
   width: clamp(460px, 54vw, 760px);
   background: linear-gradient(
     90deg,
-    rgba(47, 0, 6, 0.92) 0%,
-    rgba(47, 0, 6, 0.82) 48%,
-    rgba(47, 0, 6, 0.38) 78%,
-    rgba(47, 0, 6, 0) 100%
+    rgba(37, 4, 4, 0.92) 0%,
+    rgba(37, 4, 4, 0.82) 48%,
+    rgba(37, 4, 4, 0.38) 78%,
+    rgba(37, 4, 4, 0) 100%
   );
 }
 .home-hero:after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, transparent 47%, rgba(30, 10, 5, 0.25) 100%);
+  background: linear-gradient(90deg, transparent 47%, rgba(37, 4, 4, 0.25) 100%);
 }
 .hero-copy {
   position: absolute;
@@ -178,7 +178,7 @@
 }
 .pro-intro h2 {
   max-width: 620px;
-  font-family: Inter, Arial, sans-serif;
+  font-family: var(--body-font);
   font-size: calc(clamp(32px, 3.3vw, 46px) * var(--locale-heading-scale, 1));
   line-height: 1.02;
   color: transparent;
@@ -195,7 +195,7 @@
   font-size: 15px;
   line-height: 1.68;
   margin: 0;
-  color: #4e3c34;
+  color: var(--ink);
 }
 .solution-cards {
   max-width: 1280px;
@@ -229,7 +229,7 @@
   aspect-ratio: auto;
   position: relative;
   overflow: hidden;
-  background: #4b3025;
+  background: var(--brown-dark);
 }
 .solution-card:nth-child(n + 2):nth-child(-n + 3) .solution-card-image,
 .solution-card:nth-child(n + 4) .solution-card-image {
@@ -304,7 +304,7 @@
 }
 .solution-card-detail p {
   margin: 0 0 16px;
-  color: #56443b;
+  color: var(--ink);
   font-size: 13px;
   line-height: 1.65;
 }
@@ -337,11 +337,11 @@
 }
 .pro-section .event-strip {
   border-top: 4px solid var(--red);
-  background: #420009;
+  background: var(--wine);
   color: #fff;
 }
 .pro-section .event-strip .eyebrow {
-  color: #e2cdb4;
+  color: var(--sand);
 }
 .pro-section .event-strip > button {
   background: var(--paper);
@@ -355,7 +355,7 @@
   position: relative;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: #e5ddca;
+  background: var(--paper-mid);
   overflow: hidden;
 }
 .academy-section > img {
@@ -420,7 +420,7 @@
 }
 @media (max-width: 900px) {
   .home-hero {
-    top: 96px;
+    top: var(--site-header-height, 96px);
     height: min(690px, calc(100svh - 96px));
   }
   .hero-copy {
@@ -468,7 +468,7 @@
 }
 @media (max-width: 650px) {
   .home-hero {
-    top: 72px;
+    top: var(--site-header-height, 72px);
     height: min(520px, calc(70svh - 94px));
     min-height: 430px;
   }
@@ -637,8 +637,8 @@
 .home-armenia {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: #f2eee5;
-  color: #351014;
+  background: var(--paper);
+  color: var(--wine);
 }
 .home-armenia-photo {
   min-height: clamp(340px, 34vw, 600px);
@@ -672,7 +672,7 @@
   margin: 0;
 }
 .home-armenia-text {
-  color: #514039;
+  color: var(--ink);
   font-size: clamp(16px, 1.4vw, 23px);
   line-height: 1.6;
   max-width: 48ch;
@@ -705,11 +705,11 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
-  border-top: 1px solid #c8bbaa;
+  border-top: 1px solid var(--sand);
   padding-top: 18px;
   margin-top: 26px;
   font-size: 14px;
-  color: #66554a;
+  color: var(--brown);
 }
 .home-armenia-address a {
   color: inherit;
@@ -737,7 +737,7 @@
 
 /* Keep the portrait café photograph in its original proportions. */
 .home-hero-local {
-  background: #3b1018;
+  background: var(--wine);
 }
 .home-hero-local .hero-panel,
 .home-hero-local::after {
@@ -785,8 +785,8 @@
     max-width: 58%;
     aspect-ratio: 1 / 1;
     object-position: center 48%;
-    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 70%);
-    mask-image: linear-gradient(to right, transparent 0%, #000 70%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, var(--ink) 70%);
+    mask-image: linear-gradient(to right, transparent 0%, var(--ink) 70%);
   }
 }
 

@@ -1,12 +1,4 @@
 @font-face {
-  font-family: 'Bowlby One SC';
-  src: url('https://fonts.gstatic.com/s/bowlbyonesc/v27/DtVlJxerQqQm37tzN3wMug9P_g_2oipOnuA.woff2')
-    format('woff2');
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
   font-family: Inter;
   src: url('/brand/inter-var.woff2') format('woff2');
   font-style: normal;
@@ -14,19 +6,36 @@
   font-display: swap;
 }
 :root {
-  font-family: Inter, Arial, sans-serif;
-  color: #250404;
-  background: #f2ede0;
+  /* Cafés Richard brand colours, using the supplied RGB values. */
+  --red: #cf0009;
+  --red-deep: #af0713;
+  --red-dark: #910a00;
+  --wine: var(--red-deep);
+  --paper: #f2ede0;
+  --paper-mid: #e7dfc8;
+  --sand: #d3c8aa;
+  --orange: #d37f39;
+  --brown: #704e32;
+  --brown-dark: #662300;
+  --brown-medium: #8c460a;
+  --taupe: #af8d72;
+  --ink: #250404;
+  --white: #fff;
+  --blue: #00a3df;
+  --blue-dark: #0064aa;
+  --indigo: #1e3286;
+  --yellow: #faae00;
+  --amber: #f08700;
+  --orange-deep: #e66400;
+  --green: #37a55a;
+  --green-dark: #2d784b;
+  --red-hover: var(--red-deep);
+  --scroll: 0%;
+  font-family: var(--body-font);
+  color: var(--ink);
+  background: var(--paper);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --paper: #f2ede0;
-  --white: #fff;
-  --ink: #250404;
-  --red: #d90010;
-  --red-hover: #b8000c;
-  --sand: #d3c8aa;
-  --brown: #662300;
-  --scroll: 0%;
 }
 * {
   box-sizing: border-box;
@@ -89,7 +98,7 @@ select:focus-visible {
   position: sticky;
   top: 0;
   z-index: 41;
-  background: #360000;
+  background: var(--wine);
 }
 .language-control {
   position: relative;
@@ -347,7 +356,7 @@ select:focus-visible {
 .coffee-range > div > p:not(.eyebrow) {
   font-size: 16px;
   line-height: 1.75;
-  color: #4e3c34;
+  color: var(--ink);
   margin: 0 0 27px;
 }
 .equipment-section {
@@ -448,7 +457,7 @@ select:focus-visible {
   background: transparent;
   border: 0;
   padding: 2px 0;
-  color: #49352e;
+  color: var(--ink);
   text-align: left;
   font-size: 13px;
   line-height: 1.35;
@@ -487,7 +496,7 @@ select:focus-visible {
 .status-note {
   font-size: 11px;
   line-height: 1.55;
-  color: #684e44;
+  color: var(--brown-dark);
   margin: 0;
 }
 .submit-button {
@@ -821,12 +830,12 @@ html {
 }
 .pro-mega-grid {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(230px, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
 }
 .mega-business-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px 16px;
 }
 .product-mega-grid {
@@ -915,6 +924,9 @@ html {
   line-height: 1.45;
   cursor: pointer;
   transition: color 0.15s ease;
+}
+.about-standard-menu a.mega-text-link {
+  box-sizing: border-box;
 }
 .mega-text-link:hover,
 .mega-text-link:focus-visible {
@@ -1050,7 +1062,7 @@ html {
     padding: 26px 24px 32px;
   }
   .pro-mega-grid {
-    grid-template-columns: minmax(0, 2.3fr) minmax(190px, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
   }
   .mega-business-grid {
@@ -1480,7 +1492,8 @@ html {
   .mobile-submenu-list {
     padding-top: 8px;
   }
-  .mobile-submenu-list button {
+  .mobile-submenu-list button,
+  .mobile-submenu-list .mobile-academy-link {
     width: 100%;
     min-height: 50px;
     padding: 8px 0;
@@ -1494,8 +1507,11 @@ html {
     text-align: left;
     font-size: 13px;
     font-weight: 800;
+    color: var(--ink);
+    text-decoration: none;
   }
-  .mobile-submenu-list button svg {
+  .mobile-submenu-list button svg,
+  .mobile-submenu-list .mobile-academy-link svg {
     width: 18px;
     flex: none;
   }
@@ -1547,28 +1563,93 @@ h3,
   letter-spacing: 0;
 }
 
-/* Script-specific families keep display lettering consistent in each locale. */
-:root {
-  --display-font: 'Bowlby One SC', Inter, Arial, sans-serif;
+/* Gill Sans Nova is used when the visitor has the licensed web font installed.
+   Open, locally hosted fonts provide coverage on every platform. */
+@font-face {
+  font-family: 'Richard Gill Ultra';
+  src: local('Gill Sans Nova Ultra Bold'), local('GillSansNova-UltraBold'), local('Gill Sans Ultra Bold'), local('GillSans-UltraBold');
+  font-weight: 400;
 }
-:root[lang='hy'] {
-  --display-font: 'Noto Sans Armenian', Inter, Arial, sans-serif;
-  font-family: 'Noto Sans Armenian', Inter, Arial, sans-serif;
+@font-face {
+  font-family: 'Richard Gill';
+  src: local('Gill Sans Nova Regular'), local('GillSansNova-Regular'), local('Gill Sans Regular'), local('GillSans');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Richard Gill';
+  src: local('Gill Sans Nova Bold'), local('GillSansNova-Bold'), local('Gill Sans Bold'), local('GillSans-Bold');
+  font-weight: 700;
+}
+:root {
+  --body-font: 'Richard Gill', 'Jost', 'Noto Sans Armenian', Inter, Arial, sans-serif;
+  --subtitle-font: 'Richard Gill', 'Jost', 'Noto Sans Armenian', Inter, Arial, sans-serif;
+  --display-font: 'Richard Gill Ultra', 'Bowlby One SC', 'Jost', 'Noto Sans Armenian', Arial, sans-serif;
+  --locale-heading-scale: 1;
+  --site-header-height: 92px;
 }
 :root[lang='ru'] {
-  --display-font: 'Rubik', Inter, Arial, sans-serif;
-  font-family: 'Rubik', Inter, Arial, sans-serif;
+  --body-font: 'Richard Gill', 'Jost', Inter, Arial, sans-serif;
+  --subtitle-font: var(--body-font);
+  --display-font: 'Jost', Inter, Arial, sans-serif;
+  --locale-heading-scale: 0.88;
 }
-:root[lang='hy'] :is(h1, h2, h3, .solution-card-title strong, .category-card strong),
-:root[lang='ru'] :is(h1, h2, h3, .solution-card-title strong, .category-card strong) {
+:root[lang='hy'] {
+  --body-font: 'Noto Sans Armenian', Inter, Arial, sans-serif;
+  --subtitle-font: var(--body-font);
+  --display-font: var(--body-font);
+  --locale-heading-scale: 0.88;
+}
+:root[lang='ru'] :is(h1, h2, h3, .solution-card-title strong, .category-card strong),
+:root[lang='hy'] :is(h1, h2, h3, .solution-card-title strong, .category-card strong) {
   font-family: var(--display-font);
   font-weight: 900;
 }
 
-:root {
-  --locale-heading-scale: 1;
+/* Keep the logo clear of neighbouring elements on every screen. */
+#root .site-header {
+  height: var(--site-header-height);
+  min-height: var(--site-header-height);
 }
-:root[lang='ru'],
-:root[lang='hy'] {
-  --locale-heading-scale: 0.88;
+#root .site-header .brand {
+  height: auto;
+  transform: none;
+}
+#root .site-header .brand img {
+  display: block;
+  width: 100%;
+}
+#root .nav-dropdown {
+  top: var(--site-header-height);
+  max-height: calc(100svh - var(--site-header-height));
+}
+html {
+  scroll-padding-top: var(--site-header-height);
+}
+@media (min-width: 901px) {
+  #root .site-header {
+    grid-template-columns: 156px minmax(0, 1fr) auto;
+  }
+  #root .site-header .brand {
+    margin-inline: 12px;
+  }
+}
+@media (min-width: 651px) and (max-width: 900px) {
+  :root { --site-header-height: 100px; }
+  #root .site-header {
+    grid-template-rows: 54px 34px;
+    padding-block: 4px;
+  }
+  #root .site-header .brand {
+    width: 108px;
+    margin-left: 8px;
+  }
+}
+@media (max-width: 650px) {
+  :root { --site-header-height: 76px; }
+  #root .site-header .brand { margin-left: 8px; }
+  #root .mobile-menu-drawer,
+  #root .is-mobile-menu-open .primary-nav,
+  #root .is-mobile-menu-open .nav-group.is-open > .nav-dropdown {
+    top: var(--site-header-height);
+  }
 }

@@ -54,13 +54,10 @@ export default function HomePage({
 }: Props) {
   const local = armeniaFeature[lang];
   const businessImages = [
-    '/brand/pro-cafe.webp',
-    '/brand/hotel.webp',
-    '/brand/bakery.webp',
-    '/brand/coffee-1.webp',
-    '/brand/equipment.webp',
-    '/brand/service.webp',
-    '/brand/hero-poster.webp',
+    '/brand/solutions/pro-cafe.webp',
+    '/brand/solutions/hotel.webp',
+    '/brand/collection/coffee-1.webp',
+    '/brand/solutions/equipment.webp',
   ];
 
   return (
@@ -72,7 +69,7 @@ export default function HomePage({
         >
           <img
             className="hero-media"
-            src="/brand/yerevan-posts/window.jpg"
+            src="/brand/editorial/cafe-street.jpg"
             alt=""
             fetchPriority="high"
             decoding="async"
@@ -150,8 +147,8 @@ export default function HomePage({
       <section className="coffee-section">
         <div className="coffee-photo">
           <img
-            src="https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-09/torrefaction_cafes_richard_0.jpg.webp?h=3bdd6cc2&itok=ePZg7ndG"
-            alt="Coffee roasting at Cafés Richard"
+            src="/brand/editorial/coffee-selection.jpg"
+            alt="Cafés Richard coffee and espresso"
             loading="lazy"
           />
         </div>
@@ -173,7 +170,7 @@ export default function HomePage({
         </div>
       </section>
       <section className="commit-section" id="commitments">
-        <img src="/brand/coffee-2.webp" alt="Coffee sourcing and roasting" loading="lazy" />
+        <img src="/brand/collection/coffee-2.webp" alt="Coffee sourcing and roasting" loading="lazy" />
         <div className="commit-copy">
           <p className="eyebrow">CAFÉS RICHARD</p>
           <h2>

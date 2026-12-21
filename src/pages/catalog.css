@@ -11,7 +11,7 @@
 }
 .catalog-editorial-heading .eyebrow {
   margin: 0 0 13px;
-  color: #4b1018;
+  color: var(--wine);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: .13em;
@@ -19,8 +19,8 @@
 }
 .catalog-editorial-heading h1 {
   margin: 0;
-  color: #4b1018;
-  font: 400 clamp(54px, 7vw, 104px)/.98 Georgia, 'Times New Roman', serif;
+  color: var(--wine);
+  font: 700 clamp(54px, 7vw, 104px)/.98 var(--subtitle-font);
   letter-spacing: -.055em;
 }
 .catalog-single-section .category-tabs { margin-bottom: 32px; }
@@ -28,7 +28,7 @@
 .catalog-source-note {
   margin: -34px 0 25px auto;
   max-width: 480px;
-  color: #71655d;
+  color: var(--brown);
   font-size: 11px;
   line-height: 1.55;
   text-align: right;
@@ -40,16 +40,16 @@
   align-items: flex-start;
   justify-content: center;
   padding: 40px 0;
-  border-top: 1px solid rgba(33, 23, 20, .2);
+  border-top: 1px solid rgba(37, 4, 4, .2);
 }
-.catalog-empty-state .eyebrow { color: #4b1018; }
+.catalog-empty-state .eyebrow { color: var(--wine); }
 .catalog-empty-state h2 {
   max-width: 760px;
   margin: 12px 0;
-  color: #4b1018;
-  font: 400 clamp(34px, 5vw, 64px)/1.02 Georgia, 'Times New Roman', serif;
+  color: var(--wine);
+  font: 700 clamp(34px, 5vw, 64px)/1.02 var(--subtitle-font);
 }
-.catalog-empty-state > p:not(.eyebrow) { color: #695b53; font-size: 14px; }
+.catalog-empty-state > p:not(.eyebrow) { color: var(--brown); font-size: 14px; }
 .catalog-empty-state button {
   display: inline-flex;
   align-items: center;
@@ -57,8 +57,8 @@
   margin-top: 20px;
   padding: 12px 0;
   border: 0;
-  border-bottom: 1px solid #4b1018;
-  color: #4b1018;
+  border-bottom: 1px solid var(--wine);
+  color: var(--wine);
   background: transparent;
   font: inherit;
   font-size: 12px;
@@ -67,10 +67,10 @@
 .catalog-empty-state button svg { width: 16px; transition: transform .2s ease; }
 .catalog-empty-state button:hover svg { transform: translateX(4px); }
 .catalog-cover {
-  --cat-ivory: #f2eee5;
-  --cat-burgundy: #4b1018;
-  --cat-espresso: #211714;
-  --cat-sand: #b99a70;
+  --cat-ivory: var(--paper);
+  --cat-burgundy: var(--wine);
+  --cat-espresso: var(--ink);
+  --cat-sand: var(--sand);
   min-height: min(680px, calc(100svh - 88px));
   display: grid;
   grid-template-columns: minmax(360px, 0.82fr) minmax(0, 1.18fr);
@@ -107,7 +107,7 @@
   letter-spacing: -0.055em;
 }
 .catalog-cover-copy > p:not(.eyebrow) {
-  color: #786d64;
+  color: var(--brown);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -136,7 +136,7 @@
   min-height: 540px;
   margin: 28px 28px 28px 0;
   overflow: hidden;
-  background: #e5ded2;
+  background: var(--paper-mid);
 }
 .catalog-cover-image img {
   position: absolute;
@@ -151,16 +151,15 @@
   position: absolute;
   right: 25px;
   bottom: 22px;
-  color: #6e5c4d;
+  color: var(--brown-dark);
   font:
-    italic 13px Georgia,
-    serif;
+    italic 13px var(--subtitle-font);
 }
 .catalog-cover-caption {
   position: absolute;
   right: 8px;
   top: 50%;
-  color: #786d64;
+  color: var(--brown);
   font-size: 8px;
   letter-spacing: 0.16em;
   writing-mode: vertical-rl;
@@ -169,7 +168,7 @@
 .catalog-section {
   position: relative;
   padding: 78px clamp(24px, 7vw, 104px) 95px;
-  background: var(--paper, #f2eee5);
+  background: var(--paper, var(--paper));
 }
 .catalog-anchor {
   position: absolute;
@@ -190,7 +189,7 @@
 .catalog-header > p {
   max-width: 190px;
   margin: 0 0 5px;
-  color: #695b53;
+  color: var(--brown);
   font-size: 9px;
   font-weight: 750;
   letter-spacing: 0.12em;
@@ -218,7 +217,7 @@
   bottom: 6px;
   left: 0;
   border-radius: 999px;
-  background: #cf0009;
+  background: var(--red);
   pointer-events: none;
   transition: transform 420ms cubic-bezier(.2, .75, .25, 1), width 320ms cubic-bezier(.2, .75, .25, 1);
   will-change: transform, width;
@@ -234,7 +233,7 @@
   border: 0;
   border-radius: 999px;
   background: transparent;
-  color: var(--espresso, #211714);
+  color: var(--espresso, var(--ink));
   font-size: 9px;
   font-weight: 750;
   letter-spacing: 0.045em;
@@ -252,10 +251,10 @@
   background: transparent;
   color: #fff;
 }
-.category-tabs button:not(.selected):hover { color: #cf0009; }
+.category-tabs button:not(.selected):hover { color: var(--red); }
 .category-tabs button:focus-visible,
 .category-card:focus-visible {
-  outline: 2px solid #b99a70;
+  outline: 2px solid var(--sand);
   outline-offset: 3px;
 }
 .category-grid {
@@ -281,7 +280,7 @@
   padding: 0;
   overflow: hidden;
   border: 0;
-  border-bottom: 1px solid rgba(33, 23, 20, 0.22);
+  border-bottom: 1px solid rgba(37, 4, 4, 0.22);
   background: transparent;
   text-align: left;
   cursor: pointer;
@@ -317,7 +316,7 @@
   height: clamp(210px, 23vw, 320px);
   padding: 14px;
   object-fit: contain;
-  background: #e8e1d7;
+  background: var(--paper-mid);
   mix-blend-mode: multiply;
   transition: transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -331,11 +330,10 @@
   top: 23px;
   left: 24px;
   padding: 0;
-  color: #4b1018;
+  color: var(--wine);
   background: transparent;
   font:
-    italic 14px Georgia,
-    serif;
+    italic 14px var(--subtitle-font);
 }
 .category-detail {
   position: relative;
@@ -347,12 +345,12 @@
   padding: 12px 38px 12px 2px;
   transform: none;
   opacity: 1;
-  color: #211714;
+  color: var(--ink);
   background: transparent;
 }
 .category-detail small,
 .category-detail em {
-  color: #74665d;
+  color: var(--brown);
   font-size: 8px;
   font-style: normal;
   line-height: 1.35;
@@ -365,7 +363,7 @@
   max-width: none;
   min-height: 0;
   padding: 4px 0;
-  color: #211714;
+  color: var(--ink);
   background: transparent;
   font-size: 16px;
   font-weight: 700;
@@ -377,7 +375,7 @@
   right: 5px;
   bottom: 26px;
   width: 18px;
-  color: #4b1018;
+  color: var(--wine);
   transition: transform 0.2s;
 }
 .category-card:hover > svg {
@@ -386,7 +384,7 @@
 .coffee-selection {
   margin-top: 72px;
   padding-top: 48px;
-  border-top: 1px solid rgba(33, 23, 20, 0.24);
+  border-top: 1px solid rgba(37, 4, 4, 0.24);
 }
 .coffee-selection-heading {
   display: flex;
@@ -396,15 +394,15 @@
 }
 .coffee-selection-heading .eyebrow {
   margin-bottom: 13px;
-  color: #4b1018;
+  color: var(--wine);
   font-size: 10px;
   letter-spacing: 0.14em;
 }
 .coffee-selection-heading h2 {
   max-width: 820px;
   margin: 0;
-  color: #4b1018;
-  font: 400 clamp(38px, 5.2vw, 68px)/1.02 Georgia, 'Times New Roman', serif;
+  color: var(--wine);
+  font: 700 clamp(38px, 5.2vw, 68px)/1.02 var(--subtitle-font);
   letter-spacing: -0.045em;
 }
 .coffee-selection-grid {
@@ -430,13 +428,13 @@
 .coffee-selection-grid.is-visible .coffee-product-card:nth-child(5) { transition-delay: 70ms; }
 .coffee-selection-grid.is-visible .coffee-product-card:nth-child(6) { transition-delay: 140ms; }
 .coffee-product-card:hover .coffee-product-meta h3 {
-  color: #4b1018;
+  color: var(--wine);
 }
 .coffee-product-image {
   height: clamp(280px, 29vw, 390px);
   position: relative;
   overflow: hidden;
-  background: #ebe5dc;
+  background: var(--paper-mid);
   transition: background-color 0.45s ease;
 }
 .coffee-product-image img {
@@ -457,7 +455,7 @@
   justify-content: center;
   gap: 13px;
   padding: clamp(24px, 4vw, 54px);
-  color: #4b1018;
+  color: var(--wine);
   background: rgba(255, 255, 255, 0.88);
   opacity: 0;
   transform: translateY(10px);
@@ -472,7 +470,7 @@
 }
 .coffee-product-reveal strong {
   max-width: 360px;
-  font: 400 clamp(26px, 3vw, 40px)/1.08 Georgia, 'Times New Roman', serif;
+  font: 700 clamp(26px, 3vw, 40px)/1.08 var(--subtitle-font);
   letter-spacing: -0.035em;
 }
 @media (hover: hover) and (pointer: fine) {
@@ -492,10 +490,9 @@
   position: absolute;
   top: 15px;
   left: 16px;
-  color: #4b1018;
+  color: var(--wine);
   font:
-    italic 14px Georgia,
-    serif;
+    italic 14px var(--subtitle-font);
 }
 .coffee-product-meta {
   padding: 14px 2px 0;
@@ -503,15 +500,15 @@
 .coffee-product-meta p,
 .coffee-product-meta small {
   margin: 0;
-  color: #786b62;
+  color: var(--brown);
   font-size: 9px;
   letter-spacing: 0.09em;
   text-transform: uppercase;
 }
 .coffee-product-meta h3 {
   margin: 5px 0;
-  color: #211714;
-  font: 400 clamp(24px, 2.5vw, 32px)/1.1 Georgia, 'Times New Roman', serif;
+  color: var(--ink);
+  font: 700 clamp(24px, 2.5vw, 32px)/1.1 var(--subtitle-font);
   line-height: 1.15;
   font-weight: 700;
   letter-spacing: -0.025em;
@@ -520,13 +517,13 @@
 }
 .coffee-product-meta > span {
   display: block;
-  color: #4b1018;
+  color: var(--wine);
   font-size: 11px;
 }
 .coffee-product-meta small {
   display: block;
   margin-top: 8px;
-  color: #786b62;
+  color: var(--brown);
   font-size: 10px;
   line-height: 1.5;
 }

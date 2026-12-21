@@ -4,6 +4,8 @@ import { editorialCopy } from '../editorial-copy';
 import type { Lang, Page, Translations } from '../types';
 import './about-navigation.css';
 
+const coffeeAcademyUrl = 'https://www.cafesrichard.fr/lacademie-du-cafe';
+
 export default function AboutNavigation({ lang, t, onNavigate, mobile = false }: {
   lang: Lang; t: Translations; onNavigate: (page: Page) => void; mobile?: boolean;
 }) {
@@ -18,9 +20,15 @@ export default function AboutNavigation({ lang, t, onNavigate, mobile = false }:
     return (
       <div className="mobile-submenu-list">
         {groups.flatMap((group) => group.links).map(([page, title]) => (
-          <button type="button" key={page} onClick={() => onNavigate(page)}>
-            <span>{title}</span><ArrowRight aria-hidden="true" />
-          </button>
+          page === 'coffee-academy' ? (
+            <a className="mobile-academy-link" key={page} href={coffeeAcademyUrl} target="_blank" rel="noreferrer">
+              <span>{title}</span><ArrowRight aria-hidden="true" />
+            </a>
+          ) : (
+            <button type="button" key={page} onClick={() => onNavigate(page)}>
+              <span>{title}</span><ArrowRight aria-hidden="true" />
+            </button>
+          )
         ))}
       </div>
     );
@@ -32,7 +40,11 @@ export default function AboutNavigation({ lang, t, onNavigate, mobile = false }:
         <section className="mega-menu-column" key={group.title}>
           <h2>{group.title}</h2>
           {group.links.map(([page, title]) => (
-            <button className="mega-text-link" key={page} onClick={() => onNavigate(page)}>{title}</button>
+            page === 'coffee-academy' ? (
+              <a className="mega-text-link" key={page} href={coffeeAcademyUrl} target="_blank" rel="noreferrer">{title}</a>
+            ) : (
+              <button className="mega-text-link" key={page} onClick={() => onNavigate(page)}>{title}</button>
+            )
           ))}
         </section>
       ))}
