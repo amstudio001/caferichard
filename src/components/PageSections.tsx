@@ -61,7 +61,6 @@ export function SiteFooter({
     [{ EN: 'In Armenia', HY: 'Հայաստանում', RU: 'В Армении' }[lang], 'armenia'],
     [aboutLabels[lang].commitments, 'commitments'],
     [aboutLabels[lang].international, 'international'],
-    [aboutLabels[lang].retail, 'retail'],
     [aboutLabels[lang]['coffee-academy'], 'coffee-academy'],
   ];
 
