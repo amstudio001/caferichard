@@ -179,7 +179,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     hotel: {
       title: 'A range for every hotel moment',
-      intro: 'The French site presents hotel coffee service across breakfast, restaurant and bar, guest rooms, seminars and spa spaces, with coffee, tea, herbal infusions and gourmet drinks.',
+      intro: 'Create a consistent coffee experience across breakfast, the restaurant and bar, guest rooms, seminars and spa spaces, with coffee, tea, herbal infusions and gourmet drinks for every moment.',
       entries: [
         { name: 'Rendez-Vous Cafés Richard', detail: 'A hospitality coffee blend of Peru, Brazil and India, described with fruity sweetness, gentle acidity, chocolate and subtle spice.' },
         { name: 'Breakfast selection', detail: 'Coffee, tea, herbal infusions, chocolate and milk-based drinks such as cappuccino, matcha latte and chai latte.' },
@@ -215,7 +215,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     coffeeShop: {
       title: 'Specialty coffee and a wider menu',
-      intro: 'The French coffee-shop page combines specialty coffees with loose-leaf tea, herbal infusions, chocolate drinks, accessories and recipe inspiration.',
+      intro: 'Build a distinctive coffee-shop menu with specialty coffees, loose-leaf tea, herbal infusions, chocolate drinks, barista accessories and ideas for creative recipes.',
       entries: [
         { name: 'Colombia Supremo', detail: 'A specialty coffee from Huila, described with apricot and milk-chocolate notes.' },
         { name: 'Sumatra Orang Utan', detail: 'A specialty coffee from the Gayo Highlands with a full body and dried-fruit notes.' },
@@ -233,7 +233,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     workplace: {
       title: 'A considered office coffee break',
-      intro: 'The workplace page covers Office Coffee Services and collective catering: freshly roasted coffee, machines, tea, herbal infusions, gourmet drinks and coffee-corner concepts.',
+      intro: 'Shape a welcoming office coffee service with freshly roasted coffee, reliable machines, tea, herbal infusions, gourmet drinks and practical coffee-corner concepts.',
       entries: [
         { name: 'Massaya', detail: 'A full-bodied, velvety blend from organic terroirs in the Americas, with subtle woody notes.' },
         { name: 'Espresso pods and capsules', detail: 'The French page presents a selection of espresso pods and capsule formats for office break spaces.' },
@@ -307,7 +307,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     hotel: {
       title: 'Սուրճի տեսականի՝ հյուրանոցի տարբեր ծառայությունների համար',
-      intro: 'Ֆրանսիական կայքը ներկայացնում է հյուրանոցային սպասարկման տարբեր պահեր՝ նախաճաշ, ռեստորան և բար, հյուրասենյակներ, սեմինարներ և սպա տարածքներ։',
+      intro: 'Հյուրանոցի համար կարելի է ստեղծել միասնական սուրճի փորձառություն՝ նախաճաշի, ռեստորանի և բարի, հյուրասենյակների, սեմինարների ու սպա տարածքների համար՝ սուրճով, թեյով և հատուկ ըմպելիքներով։',
       entries: [
         { name: 'Rendez-Vous Cafés Richard', detail: 'Պերուի, Բրազիլիայի և Հնդկաստանի սուրճերից կազմված հյուրանոցային խառնուրդ՝ մրգային քաղցրությամբ, մեղմ թթվայնությամբ, շոկոլադի և համեմունքների նոտաներով։' },
         { name: 'Նախաճաշի ընտրանի', detail: 'Սուրճ, թեյ, բուսական թուրմեր, շոկոլադ և կաթնային ըմպելիքներ՝ կապուչինո, մատչա լատտե և չայ լատտե։' },
@@ -343,7 +343,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     coffeeShop: {
       title: 'Սպասարկում՝ յուրահատուկ սուրճի տեսականիով',
-      intro: 'Cafés Richard-ի ֆրանսիական կայքում մասնագիտացված սրճարանների համար ներկայացված են հատուկ սուրճեր, թեյեր, բուսական թուրմեր, շոկոլադե ըմպելիքներ և մատուցման պարագաներ։',
+      intro: 'Սրճարանի մենյուն կարելի է դարձնել առանձնահատուկ՝ ներառելով հատուկ սուրճեր, թեյեր, բուսական թուրմեր, շոկոլադե ըմպելիքներ, բարիստայի պարագաներ և ստեղծագործ բաղադրատոմսեր։',
       entries: [
         { name: 'Colombia Supremo', detail: 'Հուիլայի հատուկ սուրճ՝ ծիրանի և կաթնային շոկոլադի նոտաներով։' },
         { name: 'Sumatra Orang Utan', detail: 'Գայո լեռնաշխարհի հատուկ սուրճ՝ լիահամ բնույթով և չորացրած մրգերի նոտաներով։' },
@@ -361,7 +361,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     workplace: {
       title: 'Սուրճի ընդմիջում աշխատավայրում',
-      intro: 'Աշխատավայրի էջն ընդգրկում է գրասենյակային սուրճի սպասարկումը և ընդհանուր սննդի տարածքները՝ թարմ բոված սուրճ, սարքեր, թեյ, բուսական թուրմեր, շոկոլադե ըմպելիքներ և սուրճի անկյուններ։',
+      intro: 'Աշխատավայրում կարելի է ստեղծել հարմարավետ սուրճի ծառայություն՝ թարմ բոված սուրճով, հուսալի սարքերով, թեյով, բուսական թուրմերով, հատուկ ըմպելիքներով և գործնական սուրճի անկյուններով։',
       entries: [
         { name: 'Massaya', detail: 'Ամերիկայի օրգանական տարածաշրջանների լիահամ, թավշյա խառնուրդ՝ մեղմ փայտային նոտաներով։' },
         { name: 'Էսպրեսսո պոդեր և կապսուլաներ', detail: 'Ֆրանսիական էջում գրասենյակային ընդմիջման համար ներկայացված են էսպրեսսո պոդերի ու կապսուլաների ընտրանի։' },
@@ -435,7 +435,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     hotel: {
       title: 'Ассортимент для разных моментов в отеле',
-      intro: 'Французская страница рассматривает кофе для завтраков, ресторанов и баров, номеров, семинаров и спа-зон.',
+      intro: 'Создайте цельную кофейную атмосферу для завтрака, ресторана и бара, номеров, семинаров и спа-зон — с кофе, чаем, травяными настоями и специальными напитками.',
       entries: [
         { name: 'Rendez-Vous Cafés Richard', detail: 'Гостиничный купаж из кофе Перу, Бразилии и Индии с фруктовой сладостью, лёгкой кислотностью, шоколадными и пряными нотами.' },
         { name: 'Завтрак', detail: 'Кофе, чай, травяные настои, шоколад и молочные напитки, включая капучино, матча-латте и чай-латте.' },
@@ -471,7 +471,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     coffeeShop: {
       title: 'Особый кофе и более широкое меню',
-      intro: 'Французская страница для кофеен объединяет особые сорта кофе, чай, травяные настои, шоколадные напитки, аксессуары и идеи рецептов.',
+      intro: 'Сформируйте выразительное меню кофейни с особенными сортами кофе, чаем, травяными настоями, шоколадными напитками, аксессуарами для бариста и идеями рецептов.',
       entries: [
         { name: 'Colombia Supremo', detail: 'Особый кофе из Уилы с нотами абрикоса и молочного шоколада.' },
         { name: 'Sumatra Orang Utan', detail: 'Особый кофе из нагорья Гайо с плотным вкусом и нотами сухофруктов.' },
@@ -489,7 +489,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
     },
     workplace: {
       title: 'Продуманная кофейная пауза в офисе',
-      intro: 'Страница для рабочих пространств охватывает офисное обслуживание кофе и коллективное питание: свежая обжарка, кофемашины, чай, травяные настои, кофейные напитки и кофейные уголки.',
+      intro: 'Продуманная офисная кофейная зона объединяет свежую обжарку, надёжные кофемашины, чай, травяные настои, специальные напитки и удобные решения для команды.',
       entries: [
         { name: 'Massaya', detail: 'Плотный бархатистый купаж из органических терруаров Америки с деликатными древесными нотами.' },
         { name: 'Эспрессо-поды и капсулы', detail: 'На французской странице представлены поды и капсульные форматы для офисных зон отдыха.' },

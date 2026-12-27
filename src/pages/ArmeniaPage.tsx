@@ -72,7 +72,7 @@ export default function ArmeniaPage({ lang, onNavigate }: { lang: Lang; onNaviga
         <img src="/brand/yerevan/outside.jpg" alt="Cafés Richard Yerevan" fetchPriority="high" />
       </section>
       <section className="armenia-story">
-        <img src="/brand/editorial/cafe-breakfast-table.jpg" alt="Coffee and breakfast at Cafés Richard" loading="lazy" />
+        <img src="/brand/yerevan-posts/interior.jpg" alt="Cafés Richard interior in Yerevan" loading="lazy" />
         <div>
           <p className="armenia-label">{t.storyLabel}</p>
           <h2>{t.storyTitle}</h2>

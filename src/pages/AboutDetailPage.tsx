@@ -4,7 +4,7 @@ import type { Lang, Page } from '../types';
 import './about-detail.css';
 
 const images: Record<AboutKind, string> = {
-  about: '/brand/editorial/cafe-terrace.jpg',
+  about: '/brand/yerevan-posts/interior2.jpg',
   international: '/brand/editorial/coffee-table.jpg',
   retail: '/brand/editorial/cafe-breakfast.jpg',
   'coffee-academy': '/brand/editorial/barista-pour.jpg',

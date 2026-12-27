@@ -17,7 +17,7 @@
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center;
+  object-position: center 72%;
 }
 .coffee-copy {
   max-width: 520px;
@@ -38,7 +38,7 @@
 .coffee-world-intro {
   min-height: min(760px, calc(100svh - 88px));
   display: grid;
-  grid-template-columns: minmax(0, 1.04fr) minmax(420px, 0.96fr);
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
   position: relative;
   background: var(--paper);
 }
@@ -107,9 +107,10 @@
   text-transform: uppercase;
 }
 .coffee-world-heading h1 {
-  max-width: 620px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   margin: 0;
-  font-size: calc(clamp(56px, 7vw, 104px) * var(--locale-heading-scale, 1));
+  font-size: calc(clamp(50px, 6.2vw, 92px) * var(--locale-heading-scale, 1));
   font-weight: 780;
   letter-spacing: -0.075em;
   line-height: 0.86;

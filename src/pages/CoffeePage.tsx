@@ -24,7 +24,7 @@ const chapters = [
     marker: '03',
     name: 'Chocolate',
     note: 'A pause made richer.',
-    image: '/brand/editorial/chocolate-selection.jpg',
+    image: '/brand/editorial/chocolate.jpg',
     tone: 'chocolate',
   },
 ];

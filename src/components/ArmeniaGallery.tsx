@@ -9,11 +9,14 @@ const photos = [
   '/brand/editorial/cafe-terrace-table.jpg',
   '/brand/editorial/coffee-cups.jpg',
   '/brand/editorial/espresso-pour.jpg',
+  '/brand/yerevan-posts/interior2.jpg',
+  '/brand/yerevan-posts/extereir2.jpg',
+  '/brand/yerevan-posts/coffee.jpg',
 ];
 const labels = {
-  EN: { title: 'Café gallery', close: 'Close gallery', previous: 'Previous photo', next: 'Next photo', open: 'View photo', captions: ['The café entrance', 'A café visit', 'Coffee and breakfast', 'At the café terrace', 'Coffee cups', 'Latte preparation'] },
-  HY: { title: 'Սրճարանի պատկերասրահ', close: 'Փակել պատկերասրահը', previous: 'Նախորդ լուսանկարը', next: 'Հաջորդ լուսանկարը', open: 'Դիտել լուսանկարը', captions: ['Սրճարանի մուտքը', 'Այց սրճարան', 'Սուրճ և նախաճաշ', 'Սրճարանի բացօթյա հատվածում', 'Սուրճի բաժակներ', 'Լատտեի պատրաստում'] },
-  RU: { title: 'Галерея кафе', close: 'Закрыть галерею', previous: 'Предыдущее фото', next: 'Следующее фото', open: 'Посмотреть фото', captions: ['Вход в кафе', 'В кафе', 'Кофе и завтрак', 'Летняя терраса', 'Чашки кофе', 'Приготовление латте'] },
+  EN: { title: 'Café gallery', close: 'Close gallery', previous: 'Previous photo', next: 'Next photo', open: 'View photo', captions: ['The café entrance', 'A café visit', 'Coffee and breakfast', 'At the café terrace', 'Coffee cups', 'Latte preparation', 'Inside the café', 'The café exterior', 'Coffee at Cafés Richard'] },
+  HY: { title: 'Սրճարանի պատկերասրահ', close: 'Փակել պատկերասրահը', previous: 'Նախորդ լուսանկարը', next: 'Հաջորդ լուսանկարը', open: 'Դիտել լուսանկարը', captions: ['Սրճարանի մուտքը', 'Այց սրճարան', 'Սուրճ և նախաճաշ', 'Սրճարանի բացօթյա հատվածում', 'Սուրճի բաժակներ', 'Լատտեի պատրաստում', 'Սրճարանի ներսում', 'Սրճարանի արտաքին տեսքը', 'Սուրճ Cafés Richard-ում'] },
+  RU: { title: 'Галерея кафе', close: 'Закрыть галерею', previous: 'Предыдущее фото', next: 'Следующее фото', open: 'Посмотреть фото', captions: ['Вход в кафе', 'В кафе', 'Кофе и завтрак', 'Летняя терраса', 'Чашки кофе', 'Приготовление латте', 'Внутри кафе', 'Внешний вид кафе', 'Кофе в Cafés Richard'] },
 };
 
 export default function ArmeniaGallery({ lang }: { lang: Lang }) {

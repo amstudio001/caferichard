@@ -352,4 +352,11 @@ export const catalogProducts: CatalogProduct[] = [
     profile: 'Hot & cold drinks',
     detail: 'Recyclable cardboard cups · Three sizes',
   },
+  ...(['IMG_7863', 'IMG_7864', 'IMG_7865', 'IMG_7866', 'IMG_7867', 'IMG_7868', 'IMG_7870'] as const).map((file, index) => ({
+    category: 'tableware' as const,
+    name: `Cafés Richard Tableware ${index + 1}`,
+    image: `/brand/catalog/tableware/${file}.jpg`,
+    profile: 'Cups & tableware',
+    detail: 'Cafés Richard collection · Cups and serving pieces',
+  })),
 ];

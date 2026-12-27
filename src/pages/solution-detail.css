@@ -268,6 +268,15 @@
 .solution-detail-page .solution-chapter:nth-child(3) .solution-chapter-image {
   aspect-ratio: 1.22;
 }
+.solution-detail-coffeeShop .solution-chapter:nth-child(3) .solution-chapter-image {
+  aspect-ratio: 1.08;
+}
+.solution-detail-hotel .solution-chapter:nth-child(3) .solution-chapter-image {
+  aspect-ratio: 1.02;
+}
+.solution-detail-coffeeShop .solution-chapter:nth-child(3) .solution-chapter-image img {
+  object-position: center 35%;
+}
 .solution-detail-page .solution-chapter-image::after,
 .solution-detail-page .solution-chapter:nth-child(1) .solution-chapter-image::after {
   content: none;

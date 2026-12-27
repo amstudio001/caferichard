@@ -35,9 +35,9 @@ export const businesses = [
 ] as const;
 export const businessImages: Record<(typeof businesses)[number], string> = {
   cafeRestaurant: '/brand/yerevan-posts/cafe.jpg',
-  hotel: '/brand/editorial/cafe-breakfast.jpg',
+  hotel: '/brand/yerevan-posts/hotel.webp',
   coffeeShop: '/brand/yerevan-posts/window.jpg',
-  workplace: '/brand/solutions/hotel.webp',
+  workplace: 'https://cdn.uc.assets.prezly.com/112a6751-7ab2-4492-a19d-5c0b7d6831fd/-/format/auto/Nescafe%CC%81%20Corner%20%281%29.jpg',
 };
 export const pages: Page[] = [
   'home',
@@ -45,7 +45,6 @@ export const pages: Page[] = [
   'armenia',
   'story',
   'international',
-  'retail',
   'coffee-academy',
   'coffee',
   'products',

@@ -64,7 +64,7 @@ export default function HomePage({
         >
           <img
             className="hero-media"
-            src="/brand/editorial/cafe-street.jpg"
+            src="/brand/yerevan-posts/extereir2.jpg"
             alt=""
             fetchPriority="high"
             decoding="async"
@@ -152,7 +152,7 @@ export default function HomePage({
       <section className="coffee-section">
         <div className="coffee-photo">
           <img
-            src="/brand/editorial/coffee-cups.jpg"
+            src="/brand/yerevan-posts/coffee.jpg"
             alt="Cafés Richard coffee served in colourful cups"
             loading="lazy"
             decoding="async"

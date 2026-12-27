@@ -5,7 +5,6 @@ export type Page =
   | 'armenia'
   | 'story'
   | 'international'
-  | 'retail'
   | 'coffee-academy'
   | 'coffee'
   | 'products'

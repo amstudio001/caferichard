@@ -598,17 +598,6 @@ function App() {
     international: (
       <AboutDetailPage kind="international" lang={lang} onNavigate={go} actionLabel={t.contact} />
     ),
-    retail: (
-      <AboutDetailPage
-        kind="retail"
-        lang={lang}
-        onNavigate={() => {
-          setCategory('all');
-          go('products');
-        }}
-        actionLabel={t.ourProducts}
-      />
-    ),
     'coffee-academy': (
       <AboutDetailPage kind="coffee-academy" lang={lang} onNavigate={go} actionLabel={t.contact} />
     ),

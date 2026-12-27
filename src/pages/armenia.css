@@ -98,7 +98,8 @@
 }
 .armenia-story img {
   display: block;
-  width: 100%;
+  width: calc(100% + var(--local-gutter));
+  margin-left: calc(-1 * var(--local-gutter));
   max-height: 540px;
   aspect-ratio: 1;
   object-fit: cover;
@@ -147,7 +148,7 @@
 .armenia-credit { display: inline-block; margin-top: 18px; font-size: 12px; color: var(--brown); }
 @media (max-width: 760px) {
   .armenia-story { grid-template-columns: 1fr; }
-  .armenia-story img { max-height: 300px; aspect-ratio: 1.5; }
+  .armenia-story img { width: 100%; margin-left: 0; max-height: 300px; aspect-ratio: 1.5; }
   .armenia-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
