@@ -168,7 +168,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Flor Fina', detail: 'A generous Arabica blend combining sweetness, smoothness, subtle aromas and a long finish.' },
         { name: 'Massaya', detail: 'A full-bodied, velvety coffee from organic terroirs of the Americas, with subtle woody notes.' },
       ],
-      note: 'These references appear on the Cafés Richard France site. Ask the Armenia team which products and formats are available locally.',
+      note: '',
       servicesTitle: 'Dedicated services',
       servicesIntro: 'Cafés Richard describes a service approach built around advice, equipment support and coffee training. Local service details can be confirmed with the Armenia team.',
       services: [
@@ -186,7 +186,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Gourmet Richard Chocolate', detail: 'A professional-machine chocolate drink featuring 34% cocoa.' },
         { name: 'Guest-room service', detail: 'The range includes pod coffee, tea and herbal tea, capsule equipment and a compact courtesy tray concept.' },
       ],
-      note: 'Product names and formats are taken from the French hotel page. Confirm local availability with Cafés Richard Armenia.',
+      note: '',
       servicesTitle: 'From breakfast to the guest room',
       servicesIntro: 'The page groups hotel service by use: restaurant and bar, guest rooms and lobby, then breakfast and conference spaces.',
       services: [
@@ -204,7 +204,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Crema d’Oro', detail: 'A full-bodied yet smooth Italian-style espresso blend of Arabica and Robusta.' },
         { name: 'Takeaway cups', detail: 'The French page lists paper cups in takeaway sizes, alongside Zinc cups for espresso, tea and hot chocolate.' },
       ],
-      note: 'These are references shown on the Cafés Richard France page; confirm which products and takeaway formats are available in Armenia.',
+      note: '',
       servicesTitle: 'Designed around the pace of service',
       servicesIntro: 'The original page distinguishes quick takeaway periods from a seated area, then describes coffee training for bakery teams.',
       services: [
@@ -222,7 +222,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Chemex', detail: 'The page pairs specialty coffee with slow-brew methods such as Chemex.' },
         { name: 'Tea and gourmet drinks', detail: 'The range includes teas and herbal infusions, chocolate drinks, accessories and creative beverage ideas.' },
       ],
-      note: 'Examples come from the Cafés Richard France page; ask the Armenia team about local product availability.',
+      note: '',
       servicesTitle: 'From coffee selection to extraction',
       servicesIntro: 'The coffee-shop offer is centered on specialty coffee, extraction methods, team expertise and a menu that reflects the venue.',
       services: [
@@ -240,7 +240,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Coffee corner', detail: 'A dedicated station concept designed around automatic coffee equipment and the workplace layout.' },
         { name: 'Tea and gourmet drinks', detail: 'The range shown includes tea and herbal infusions, chocolate drinks and other workplace break options.' },
       ],
-      note: 'Product examples and service details are from the French page. Confirm current Armenia selection and local servicing with the local team.',
+      note: '',
       servicesTitle: 'For offices and collective catering',
       servicesIntro: 'The source page distinguishes everyday office coffee breaks from higher-capacity service in cafeterias and self-service spaces.',
       services: [
@@ -258,7 +258,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Coffee Pack', detail: 'A range of pre-measured ground coffee packs is presented for batch filter preparation.' },
         { name: 'Tea and gourmet drinks', detail: 'Tea, herbal infusions, chocolate and gourmet drinks complete the beverage offer.' },
       ],
-      note: 'Product references and certifications are shown on the French site; confirm local availability and applicable specifications in Armenia.',
+      note: '',
       servicesTitle: 'Match the equipment to the service',
       servicesIntro: 'The source separates high-volume filter preparation from automatic or multi-beverage service in reception and break spaces.',
       services: [
@@ -275,7 +275,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'A custom beverage menu', detail: 'The source describes menus built around Signature Blends, Single Origins and gourmet drinks.' },
         { name: 'Event identity', detail: 'Presentation details such as menus, signage, screens, uniforms and cups can be tailored to the host identity.' },
       ],
-      note: 'The French page states turnkey event services are available in France and also describes international partner support. Contact the Armenia team to confirm what can be delivered locally.',
+      note: '',
       servicesTitle: 'From setup to the guest experience',
       servicesIntro: 'The source outlines a three-part event approach: mobile coffee expertise, a modular station, then a tailored menu and presentation.',
       services: [
@@ -296,7 +296,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Flor Fina', detail: 'Արաբիկայի առատ խառնուրդ՝ քաղցրությամբ, նրբությամբ և երկարատև ավարտով։' },
         { name: 'Massaya', detail: 'Ամերիկայի օրգանական տարածաշրջանների լիահամ, թավշյա սուրճ՝ մեղմ փայտային նոտաներով։' },
       ],
-      note: 'Այս օրինակները ներկայացված են Cafés Richard France կայքում։ Հայաստանում հասանելի տեսականին ճշտեք տեղական թիմի հետ։',
+      note: '',
       servicesTitle: 'Մասնագիտական աջակցություն',
       servicesIntro: 'Cafés Richard-ի էջում նկարագրված սպասարկումը ներառում է խորհրդատվություն, սարքավորումների աջակցություն և սուրճի ուսուցում։ Հայաստանում ծառայությունների մանրամասները ճշտեք տեղական թիմի հետ։',
       services: [
@@ -314,7 +314,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Gourmet Richard Chocolate', detail: 'Մասնագիտական սարքերի համար նախատեսված շոկոլադե ըմպելիք՝ 34% կակաոյով։' },
         { name: 'Հյուրասենյակի սպասարկում', detail: 'Էջում ներկայացված են սուրճի պոդեր, թեյ և բուսական թուրմեր, կապսուլային սարքեր և կոմպակտ հյուրասիրության սկուտեղ։' },
       ],
-      note: 'Արտադրանքի անուններն ու ձևաչափերը վերցված են ֆրանսիական հյուրանոցային էջից։ Հայաստանում հասանելիությունը ճշտեք Cafés Richard Armenia-ի հետ։',
+      note: '',
       servicesTitle: 'Նախաճաշից մինչև հյուրասենյակ',
       servicesIntro: 'Էջում սպասարկումը բաժանված է ըստ կիրառման վայրի՝ ռեստորան և բար, հյուրասենյակ և նախասրահ, նախաճաշ և հանդիպումների սրահ։',
       services: [
@@ -332,7 +332,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Crema d’Oro', detail: 'Լիահամ, բայց նուրբ իտալական ոճի էսպրեսսո՝ արաբիկայի և ռոբուստայի խառնուրդից։' },
         { name: 'Բաժակներ՝ վերցնելու համար', detail: 'Ֆրանսիական էջում կան տարբեր չափերի թղթե բաժակներ և էսպրեսսոյի, թեյի ու շոկոլադի համար մետաղական բաժակներ։' },
       ],
-      note: 'Այս օրինակները ցուցադրված են Cafés Richard France կայքում։ Հայաստանում հասանելի արտադրանքն ու վերցնելու սպասքը ճշտեք տեղական թիմի հետ։',
+      note: '',
       servicesTitle: 'Սարքավորումներ՝ սպասարկման ձևաչափին համապատասխան',
       servicesIntro: 'Ֆրանսիական էջում առանձին դիտարկվում են արագ վերցնելու սպասարկումն ու նստելու հատվածը, ինչպես նաև սուրճի ուսուցումը։',
       services: [
@@ -350,7 +350,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Chemex', detail: 'Էջում հատուկ սուրճերը ներկայացվում են նաև դանդաղ պատրաստման եղանակներով, օրինակ՝ Chemex-ով։' },
         { name: 'Թեյ և շոկոլադե ըմպելիքներ', detail: 'Տեսականին ներառում է թեյ, բուսական թուրմեր, շոկոլադե ըմպելիքներ, աքսեսուարներ և ըմպելիքների գաղափարներ։' },
       ],
-      note: 'Օրինակները վերցված են Cafés Richard France էջից։ Հայաստանում արտադրանքի հասանելիության մասին հարցրեք տեղական թիմին։',
+      note: '',
       servicesTitle: 'Սուրճի ընտրությունն ու պատրաստումը',
       servicesIntro: 'Սրճարանի մենյուն կարելի է լրացնել տարբեր ծագման սուրճերով և պատրաստման եղանակներով։ Թիմի փորձն օգնում է յուրաքանչյուր սուրճի համը ճիշտ բացահայտել։',
       services: [
@@ -368,7 +368,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Սուրճի անկյուն', detail: 'Ավտոմատ սուրճի սարքերի և աշխատավայրի դասավորության համար նախատեսված կայանի գաղափար։' },
         { name: 'Թեյ և շոկոլադե ըմպելիքներ', detail: 'Ցուցադրված տեսականին ներառում է թեյ, բուսական թուրմեր, շոկոլադե և այլ ըմպելիքներ։' },
       ],
-      note: 'Արտադրանքի օրինակներն ու սպասարկման մանրամասները վերցված են ֆրանսիական էջից։ Հայաստանում հասանելիությունն ու սպասարկման ձևը ճշտեք տեղական թիմի հետ։',
+      note: '',
       servicesTitle: 'Գրասենյակների և ընդհանուր սննդի տարածքների համար',
       servicesIntro: 'Աղբյուրի էջում տարբերակվում են գրասենյակային ամենօրյա սուրճի ընդմիջումն ու մեծ ծավալների սպասարկումը ճաշարաններում և ինքնասպասարկման տարածքներում։',
       services: [
@@ -386,7 +386,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Coffee Pack', detail: 'Նախաչափված աղացած սուրճի փաթեթներ՝ խմբաքանակով ֆիլտրային պատրաստման համար։' },
         { name: 'Թեյ և շոկոլադե ըմպելիքներ', detail: 'Առաջարկը լրացնում են թեյը, բուսական թուրմերը, շոկոլադը և շոկոլադե ըմպելիքները։' },
       ],
-      note: 'Արտադրանքի օրինակներն ու հավաստագրերը ներկայացված են ֆրանսիական կայքում։ Հայաստանում հասանելիությունը և տեղական պահանջներին համապատասխանությունը ճշտեք առանձին։',
+      note: '',
       servicesTitle: 'Սարքավորումը՝ սպասարկման ծավալին համապատասխան',
       servicesIntro: 'Աղբյուրի էջում տարբերակվում են մեծ ծավալի ֆիլտրային պատրաստումն ու ընդունարանների կամ ընդմիջման տարածքների ավտոմատ սպասարկումը։',
       services: [
@@ -403,7 +403,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Անհատական ըմպելիքների մենյու', detail: 'Աղբյուրի էջում մենյուն կազմվում է Signature Blends, Single Origins և շոկոլադե ըմպելիքների շուրջ։' },
         { name: 'Միջոցառման ինքնություն', detail: 'Մենյուն, ցուցանակները, էկրանները, համազգեստը և բաժակները կարող են համապատասխանել կազմակերպչի ոճին։' },
       ],
-      note: 'Ֆրանսիական էջում նշված է, որ ամբողջական սպասարկումը հասանելի է Ֆրանսիայում և միջազգային գործընկերներին՝ տեղական ծրագրերի համար։ Հայաստանում հնարավորությունները ճշտեք տեղական թիմի հետ։',
+      note: '',
       servicesTitle: 'Կազմակերպումից մինչև մատուցում',
       servicesIntro: 'Ֆրանսիական կայքում ներկայացված են շարժական սուրճի կայաններ, միջոցառմանը հարմարեցված մենյու և մատուցման տարբերակներ։',
       services: [
@@ -424,7 +424,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Flor Fina', detail: 'Щедрый купаж арабики, сочетающий сладость, мягкость, тонкий аромат и долгое послевкусие.' },
         { name: 'Massaya', detail: 'Плотный бархатистый кофе из органических терруаров Америки с деликатными древесными нотами.' },
       ],
-      note: 'Эти примеры представлены на сайте Cafés Richard France. Уточните у команды в Армении, какие позиции доступны на местном рынке.',
+      note: '',
       servicesTitle: 'Профессиональная поддержка',
       servicesIntro: 'На странице Cafés Richard описывает подход, включающий консультации, поддержку по оборудованию и обучение кофе. Местные услуги уточняйте у команды в Армении.',
       services: [
@@ -442,7 +442,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Gourmet Richard Chocolate', detail: 'Шоколадный напиток для профессиональных аппаратов с содержанием какао 34%.' },
         { name: 'Обслуживание номеров', detail: 'На странице представлены кофейные поды, чай и травяные настои, капсульное оборудование и компактный поднос для номера.' },
       ],
-      note: 'Названия и форматы взяты со страницы отелей французского сайта. Наличие в Армении уточняйте у Cafés Richard Armenia.',
+      note: '',
       servicesTitle: 'От завтрака до номера',
       servicesIntro: 'Страница группирует кофейное обслуживание по пространствам: ресторан и бар, номер и лобби, завтрак и конференц-зал.',
       services: [
@@ -460,7 +460,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Crema d’Oro', detail: 'Насыщенный, но мягкий эспрессо в итальянском стиле из арабики и робусты.' },
         { name: 'Стаканы навынос', detail: 'Французская страница показывает бумажные стаканы разных размеров и металлические чашки для эспрессо, чая и шоколада.' },
       ],
-      note: 'Эти примеры показаны на сайте Cafés Richard France. Уточните у местной команды, какие позиции и стаканы доступны в Армении.',
+      note: '',
       servicesTitle: 'С учётом темпа обслуживания',
       servicesIntro: 'На исходной странице отдельно рассматриваются быстрый поток и навынос, посадочная зона и обучение работе с кофе.',
       services: [
@@ -478,7 +478,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Chemex', detail: 'На странице коллекция особых сортов сочетается с медленными способами заваривания, например Chemex.' },
         { name: 'Чай и кофейные напитки', detail: 'Ассортимент включает чай, травяные настои, шоколадные напитки, аксессуары и идеи напитков.' },
       ],
-      note: 'Примеры взяты со страницы Cafés Richard France. Наличие продуктов в Армении уточняйте у местной команды.',
+      note: '',
       servicesTitle: 'От выбора кофе до экстракции',
       servicesIntro: 'Предложение для кофейни строится вокруг особого кофе, способов экстракции, знаний команды и меню, отражающего характер места.',
       services: [
@@ -496,7 +496,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Кофейный уголок', detail: 'Концепция станции с учётом автоматических кофемашин и планировки рабочего пространства.' },
         { name: 'Чай и кофейные напитки', detail: 'В представленной линейке есть чай, травяные настои, шоколадные и другие напитки.' },
       ],
-      note: 'Примеры и детали взяты с французской страницы. Наличие в Армении и местный сервис уточняйте у команды на месте.',
+      note: '',
       servicesTitle: 'Для офисов и коллективного питания',
       servicesIntro: 'Исходная страница различает ежедневные офисные кофейные паузы и обслуживание больших объёмов в столовых и зонах самообслуживания.',
       services: [
@@ -514,7 +514,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Coffee Pack', detail: 'Порционные пакеты молотого кофе представлены для приготовления фильтр-кофе большими партиями.' },
         { name: 'Чай и кофейные напитки', detail: 'Предложение дополняют чай, травяные настои, шоколад и кофейные напитки.' },
       ],
-      note: 'Продукты и сертификаты представлены на французском сайте. Наличие в Армении и соответствие местным требованиям уточняйте отдельно.',
+      note: '',
       servicesTitle: 'Оборудование под объём обслуживания',
       servicesIntro: 'На исходной странице отдельно описаны фильтр-кофе для больших объёмов и автоматическое обслуживание в приёмных и зонах отдыха.',
       services: [
@@ -531,7 +531,7 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Индивидуальное меню напитков', detail: 'В исходной странице меню строится вокруг Signature Blends, Single Origins и кофейных напитков.' },
         { name: 'Идентичность события', detail: 'Меню, вывески, экраны, форма и чашки могут отражать стиль организатора.' },
       ],
-      note: 'Французская страница сообщает, что turnkey-сервисы доступны во Франции, а международные проекты реализуются с партнёрами. Уточните у команды в Армении, что можно организовать на месте.',
+      note: '',
       servicesTitle: 'От установки до впечатления гостя',
       servicesIntro: 'Исходная страница описывает три части: мобильный кофейный формат, модульную станцию, индивидуальное меню и подачу.',
       services: [

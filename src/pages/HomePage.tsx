@@ -108,7 +108,7 @@ export default function HomePage({
                   onClick={() => openBusiness(key)}
                 >
                   <span className="solution-card-image">
-                    <img src={businessImages[key as keyof typeof businessImages]} alt="" loading="lazy" />
+                    <img src={businessImages[key as keyof typeof businessImages]} alt="" loading="lazy" decoding="async" />
                   </span>
                   <span className="solution-card-title">
                     <strong>{t[key]}</strong>
@@ -155,6 +155,7 @@ export default function HomePage({
             src="/brand/editorial/coffee-cups.jpg"
             alt="Cafés Richard coffee served in colourful cups"
             loading="lazy"
+            decoding="async"
           />
         </div>
         <div className="coffee-copy">

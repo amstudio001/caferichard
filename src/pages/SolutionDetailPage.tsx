@@ -67,6 +67,8 @@ export default function SolutionDetailPage({ t, lang, businesses, business, open
         <img
           src={businessImages[business as keyof typeof businessImages] || imageFor[business] || imageFor.cafeRestaurant}
           alt=""
+          fetchPriority="high"
+          decoding="async"
         />
         <div className="solution-detail-hero-copy">
           <h1>{title}</h1>
@@ -86,7 +88,7 @@ export default function SolutionDetailPage({ t, lang, businesses, business, open
           return (
           <article id={`solution-story-${i}`} className={`solution-chapter${i % 2 ? ' is-reversed' : ''}`} key={heading}>
             <div className="solution-chapter-image">
-              <img src={sectionImages[business][i]} alt="" loading="lazy" />
+              <img src={sectionImages[business][i]} alt="" loading="lazy" decoding="async" />
             </div>
             <div className="solution-chapter-copy">
               <h2>{heading}</h2>
@@ -109,7 +111,7 @@ export default function SolutionDetailPage({ t, lang, businesses, business, open
         </div>
         <div className="solution-range-layout">
           <figure className="solution-range-image">
-            <img src={rangeImageFor[business] || sectionImages[business][0]} alt="" loading="lazy" />
+            <img src={rangeImageFor[business] || sectionImages[business][0]} alt="" loading="lazy" decoding="async" />
           </figure>
           <div className="solution-range-items">
             {range.entries.map((entry) => (
@@ -120,13 +122,13 @@ export default function SolutionDetailPage({ t, lang, businesses, business, open
             ))}
           </div>
         </div>
-        <p className="solution-range-note">{range.note}</p>
+        {range.note && <p className="solution-range-note">{range.note}</p>}
       </section>
 
       <section id="solution-services" className="solution-services">
         <div className="solution-services-layout">
           <div className="solution-services-aside">
-            <img src={serviceImageFor[business] || sectionImages[business][2]} alt="" loading="lazy" />
+            <img src={serviceImageFor[business] || sectionImages[business][2]} alt="" loading="lazy" decoding="async" />
             <div className="solution-services-heading">
               <h2>{range.servicesTitle}</h2>
               <p>{range.servicesIntro}</p>

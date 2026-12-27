@@ -178,7 +178,7 @@ export default function CatalogPage({
             {products.map((product) => (
               <article className="coffee-product-card" key={`${product.category}-${product.name}`}>
                 <div className={`coffee-product-image${product.category === 'tea' && product.image.startsWith('https://') ? ' is-tea' : ''}`}>
-                  <img src={product.image} alt={product.name} loading="lazy" />
+                  <img src={product.image} alt={product.name} loading="lazy" decoding="async" />
                   <div className="coffee-product-reveal" aria-hidden="true">
                     <span>{product.profile}</span>
                     <strong>{product.detail || product.profile}</strong>
