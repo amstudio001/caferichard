@@ -15,7 +15,7 @@ const imageFor: Record<string, string> = {
 };
 
 const sectionImages: Record<string, [string, string, string]> = {
-  cafeRestaurant: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2026-01/cafe_pour_brasserie_restaurant.jpg.webp?h=7e5ec905&itok=6q_ktc0R', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-09/machine_a_cafe_%20traditonnelle_CHR_%20Victoria_Arduino.jpg.webp?h=75758d46&itok=zWM9ShD1', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-09/formation_barista.jpg.webp?h=0badfb5a&itok=AMpf-dQF'],
+  cafeRestaurant: ['/brand/editorial/cafe-breakfast.jpg', '/brand/yerevan-posts/details.jpg', '/brand/yerevan-posts/espresso.jpg'],
   hotel: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-07/Hotel_visuel_1.jpg.webp?h=af76b5b1&itok=hRAYRSFX', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-12/cafe-seminaire_0.jpg.webp?h=9d96f97f&itok=mg3Jpmdf', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-10/Formation_Cafe_Paris.png.webp?h=f02b0fd3&itok=2GI4iJuw'],
   bakery: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-09/cafe_boulangerie.jpg.webp?h=a5696314&itok=CqUdfN8B', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-08/Ambiance%20avec%20Gobelet%20en%20carton.jpg.webp?h=fc0531fb&itok=jWytGfFe', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-10/Formations_SCA_Barista_Paris.PNG.webp?h=131b3b72&itok=8mVlCqVA'],
   coffeeShop: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/coffee-shop.jpg.webp?h=7f23fc06&itok=X4oXBx3K', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-11/2025_V4_BDG_ZOOM5_377_%C2%A9NURRA_BD_0.jpg.webp?h=53f9eb72&itok=2Fyl9O6i', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/barista-coffee-shop.jpg.webp?h=7f23fc06&itok=U3-pY1mb'],
@@ -25,7 +25,7 @@ const sectionImages: Record<string, [string, string, string]> = {
 };
 
 const rangeImageFor: Record<string, string> = {
-  cafeRestaurant: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/cafe_terrasse_chr.jpg.webp?h=523cd59f&itok=M5z1ZQ_d',
+  cafeRestaurant: '/brand/yerevan-posts/range.jpg',
   hotel: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/Caf%C3%A9%20Rendez-vous%20%281%29.png.webp?h=c35ab9d9&itok=9zdLzX3Z',
   bakery: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/cafe_boulangerie_vae.jpg.webp?h=57024e64&itok=TXq2P6Ss',
   coffeeShop: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2026-01/chemex_0.png.webp?h=57024e64&itok=HLZHfSRa',
@@ -35,7 +35,7 @@ const rangeImageFor: Record<string, string> = {
 };
 
 const serviceImageFor: Record<string, string> = {
-  cafeRestaurant: 'https://www.cafesrichard.fr/sites/default/files/styles/880x880/public/2025-09/machine_cafe_professionnelle_traditionnelle_CHR_0.jpg.webp?h=57024e64&itok=ww6k2h6_',
+  cafeRestaurant: '/brand/yerevan-posts/dedicated.jpg',
   hotel: 'https://www.cafesrichard.fr/sites/default/files/styles/880x880/public/2025-09/Machine_moulin_cafe_CHR.jpg.webp?h=41309fc5&itok=xjFWPpY1',
   bakery: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/machine-professionnelle_boulangerie_cafe.jpg.webp?h=fbedadb7&itok=1SENpuaw',
   coffeeShop: 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-09/machine_a_cafe_%20traditonnelle_CHR_%20Victoria_Arduino.jpg.webp?h=75758d46&itok=zWM9ShD1',
