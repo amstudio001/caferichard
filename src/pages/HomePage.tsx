@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { BuyPanel } from '../components/PageSections';
 import type { Lang, Page, Translations } from '../types';
 import { contactDetails } from '../contact-details';
+import { businessImages } from '../data';
 import './home.css';
 
 type Props = {
@@ -53,12 +54,6 @@ export default function HomePage({
   openCommitments,
 }: Props) {
   const local = armeniaFeature[lang];
-  const businessImages = [
-    '/brand/solutions/pro-cafe.webp',
-    '/brand/solutions/hotel.webp',
-    '/brand/collection/coffee-1.webp',
-    '/brand/solutions/equipment.webp',
-  ];
 
   return (
     <>
@@ -105,7 +100,7 @@ export default function HomePage({
             <p>{t.proText}</p>
           </div>
           <div className="solution-cards" aria-label={t.ourPro}>
-            {businesses.map((key, index) => (
+            {businesses.map((key) => (
               <article className="solution-card" key={key}>
                 <button
                   className="solution-card-trigger"
@@ -113,7 +108,7 @@ export default function HomePage({
                   onClick={() => openBusiness(key)}
                 >
                   <span className="solution-card-image">
-                    <img src={businessImages[index]} alt="" loading="lazy" />
+                    <img src={businessImages[key as keyof typeof businessImages]} alt="" loading="lazy" />
                   </span>
                   <span className="solution-card-title">
                     <strong>{t[key]}</strong>
@@ -142,6 +137,16 @@ export default function HomePage({
         </div>
         <div className="home-armenia-photo">
           <img src="/brand/yerevan/outside.jpg" alt={local.photo} loading="lazy" />
+        </div>
+      </section>
+      <section className="home-partners" aria-labelledby="home-partners-title">
+        <div className="home-partners-heading">
+          <p className="eyebrow">CAFÉS RICHARD · ARMENIA</p>
+          <h2 id="home-partners-title">{t.partnersTitle}</h2>
+        </div>
+        <div className="home-partners-summary">
+          <p>{t.partnersHomeIntro}</p>
+          <div>{clickTo('partners', t.partnersViewAll)}</div>
         </div>
       </section>
       <section className="coffee-section">

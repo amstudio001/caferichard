@@ -12,12 +12,12 @@ export type Page =
   | 'find-your-coffee'
   | 'solutions'
   | 'contact'
-  | 'commitments';
+  | 'commitments'
+  | 'partners';
 export type Category =
   | 'coffeeBeans'
   | 'ground'
   | 'filter'
-  | 'pods'
   | 'capsules'
   | 'tea'
   | 'chocolate'

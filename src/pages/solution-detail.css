@@ -71,7 +71,7 @@
   padding: 32px 40px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 48px;
-  background: rgba(37, 4, 4, 0.93);
+  background: var(--red-deep);
   color: #fff;
   box-shadow: 0 18px 70px rgba(37, 4, 4, 0.2);
   backdrop-filter: blur(8px);
@@ -723,5 +723,129 @@
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* Keep every navigation action in the professional-solutions flow consistent. */
+.solution-detail-page .solution-detail-contact,
+.solution-detail-page .solution-detail-back,
+.solution-detail-page .solution-related-list button {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 0 18px;
+  border: 1px solid rgba(37, 4, 4, 0.14);
+  border-radius: 24px;
+  background: var(--detail-paper);
+  color: var(--detail-ink);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.055em;
+  text-shadow: none;
+  text-transform: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.solution-detail-page .solution-detail-contact:hover,
+.solution-detail-page .solution-detail-back:hover,
+.solution-detail-page .solution-related-list button:hover {
+  border-color: var(--detail-red);
+  background: var(--detail-red);
+  color: #fff;
+}
+.solution-detail-page .solution-detail-hero .solution-detail-contact,
+.solution-detail-page .solution-services .solution-detail-contact,
+.solution-detail-workplace .solution-detail-hero-copy .solution-detail-contact {
+  border-color: rgba(37, 4, 4, 0.14);
+  background: var(--detail-paper);
+  color: var(--detail-ink);
+}
+.solution-detail-page .solution-detail-hero .solution-detail-contact:hover,
+.solution-detail-page .solution-services .solution-detail-contact:hover,
+.solution-detail-workplace .solution-detail-hero-copy .solution-detail-contact:hover {
+  border-color: var(--detail-red);
+  background: var(--detail-red);
+  color: #fff;
+}
+.solution-detail-page .solution-detail-back {
+  position: absolute;
+  top: 18px;
+  left: clamp(22px, 7vw, 100px);
+  z-index: 2;
+  backdrop-filter: none;
+}
+.solution-detail-page .solution-related-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  border: 0;
+}
+.solution-detail-page .solution-related-list button {
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(37, 4, 4, 0.14);
+  padding: 0 18px;
+}
+.solution-detail-page .solution-related-list button svg,
+.solution-detail-page .solution-detail-contact svg,
+.solution-detail-page .solution-detail-back svg {
+  flex: none;
+  color: currentColor;
+  transition: transform 0.2s ease;
+}
+.solution-detail-page .solution-detail-contact:hover svg,
+.solution-detail-page .solution-related-list button:hover svg {
+  transform: translateX(4px);
+}
+.solution-detail-page .solution-detail-back:hover svg {
+  transform: translateX(-4px);
+}
+.solution-detail-page .solution-detail-back:focus-visible,
+.solution-detail-page .solution-detail-contact:focus-visible,
+.solution-detail-page .solution-related-list button:focus-visible {
+  outline: 2px solid var(--detail-red);
+  outline-offset: 4px;
+}
+
+/* Give descriptive copy enough size to read comfortably beside the photography. */
+.solution-detail-page .solution-detail-hero-copy > p:not(.eyebrow) {
+  font-size: 16px;
+  line-height: 1.7;
+}
+.solution-detail-page .solution-detail-hero .solution-detail-contact:hover,
+.solution-detail-workplace .solution-detail-hero-copy .solution-detail-contact:hover {
+  border-color: var(--paper-mid);
+  background: var(--paper-mid);
+  color: var(--ink);
+}
+.solution-detail-page .solution-chapter-copy > p,
+.solution-detail-page .solution-chapter:nth-child(1) .solution-chapter-copy > p,
+.solution-detail-page .solution-range-heading > p,
+.solution-detail-page .solution-services-heading > p {
+  font-size: 16px;
+  line-height: 1.75;
+}
+.solution-detail-page .solution-range-items p,
+.solution-detail-page .solution-services-list p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.solution-detail-page .solution-range-note {
+  font-size: 13px;
+}
+@media (max-width: 700px) {
+  .solution-detail-page .solution-detail-hero-copy > p:not(.eyebrow) {
+    font-size: 15px;
+  }
+  .solution-detail-page .solution-chapter-copy > p,
+  .solution-detail-page .solution-chapter:nth-child(1) .solution-chapter-copy > p,
+  .solution-detail-page .solution-range-heading > p,
+  .solution-detail-page .solution-services-heading > p {
+    font-size: 15px;
+  }
+  .solution-detail-page .solution-range-items p,
+  .solution-detail-page .solution-services-list p {
+    font-size: 14px;
   }
 }

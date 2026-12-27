@@ -679,7 +679,8 @@
   margin: 18px 0 24px;
 }
 .coffee-copy-action .arrow-link,
-.home-armenia-action .arrow-link {
+.home-armenia-action .arrow-link,
+.home-partners-heading .arrow-link {
   min-height: 48px;
   border-radius: 24px;
   background: var(--paper);
@@ -692,13 +693,15 @@
     border-color 0.2s ease;
 }
 .coffee-copy-action .arrow-link:hover,
-.home-armenia-action .arrow-link:hover {
+.home-armenia-action .arrow-link:hover,
+.home-partners-heading .arrow-link:hover {
   background: var(--red);
   color: #fff;
   border-color: var(--red);
 }
 .coffee-copy-action .arrow-link:hover svg,
-.home-armenia-action .arrow-link:hover svg {
+.home-armenia-action .arrow-link:hover svg,
+.home-partners-heading .arrow-link:hover svg {
   color: #fff;
 }
 .home-armenia-address {
@@ -819,4 +822,35 @@
     padding-left: 0;
     border-left: 0;
   }
+}
+
+.home-partners {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, .8fr);
+  gap: clamp(36px, 8vw, 120px);
+  align-items: center;
+  padding: clamp(56px, 8vw, 112px) clamp(24px, 8vw, 120px);
+  background: var(--paper);
+}
+.home-partners-heading h2 {
+  max-width: 530px;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--display-font);
+  font-size: calc(clamp(36px, 4.2vw, 58px) * var(--locale-heading-scale, 1));
+  font-weight: 700;
+  letter-spacing: -.045em;
+  line-height: .98;
+  text-transform: uppercase;
+}
+.home-partners-summary > p {
+  max-width: 510px;
+  margin: 0 0 24px;
+  line-height: 1.65;
+}
+@media (max-width: 900px) {
+  .home-partners { grid-template-columns: 1fr; }
+}
+@media (max-width: 650px) {
+  .home-partners { gap: 32px; padding: 48px 20px; }
 }

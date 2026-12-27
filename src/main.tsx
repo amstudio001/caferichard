@@ -5,7 +5,7 @@ import './fonts.css';
 import './style.css';
 
 import type { Category, Lang, Page } from './types';
-import { businesses, categoryKeys, pages } from './data';
+import { businessImages, businesses, categoryKeys, pages } from './data';
 import { copy } from './translations';
 import { aboutLabels } from './about-content';
 import HomePage from './pages/HomePage';
@@ -22,12 +22,15 @@ import FindCoffeePage from './pages/FindCoffeePage';
 import SolutionsPage from './pages/SolutionsPage';
 import SolutionDetailPage from './pages/SolutionDetailPage';
 import ContactPage from './pages/ContactPage';
+import PartnersPage from './pages/PartnersPage';
 import { contactDetails, hasContactEmail } from './contact-details';
 import { SiteFooter } from './components/PageSections';
 
 const languageNames: Record<Lang, string> = { EN: 'English', HY: 'Հայերեն', RU: 'Русский' };
 
 function App() {
+  const [showOpeningScreen, setShowOpeningScreen] = useState(true);
+  const [openingScreenLeaving, setOpeningScreenLeaving] = useState(false);
   const [lang, setLang] = useState<Lang>('EN');
   const [page, setPage] = useState<Page>(routeFromPath());
   const [solution, setSolution] = useState(solutionFromPath());
@@ -54,6 +57,15 @@ function App() {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [notice, setNotice] = useState('');
   const t = copy[lang];
+
+  useEffect(() => {
+    const leaveTimer = window.setTimeout(() => setOpeningScreenLeaving(true), 1200);
+    const removeTimer = window.setTimeout(() => setShowOpeningScreen(false), 1600);
+    return () => {
+      window.clearTimeout(leaveTimer);
+      window.clearTimeout(removeTimer);
+    };
+  }, []);
 
   function routeFromPath(): Page {
     const key = location.pathname.split('/').filter(Boolean)[0] || 'home';
@@ -101,6 +113,7 @@ function App() {
         retail: aboutLabels[lang].retail,
         'coffee-academy': aboutLabels[lang]['coffee-academy'],
         commitments: 'Responsible commitments',
+        partners: t.partners,
         coffee: 'Our coffee',
         products: 'Coffee, tea & chocolate',
         'find-your-coffee': 'Find your coffee',
@@ -118,6 +131,8 @@ function App() {
             ? t.solutionsIntro
             : t.heroLabel;
     }
+  }, [page, lang, solution]);
+  useEffect(() => {
     const anchor = window.location.hash.slice(1);
     if (anchor) {
       const frame = window.requestAnimationFrame(() => {
@@ -131,7 +146,7 @@ function App() {
     window.scrollTo(0, 0);
     setOpenNav(null);
     setLocaleOpen(false);
-  }, [page, lang, solution]);
+  }, [page, solution]);
 
   const go = (next: Page) => {
     history.pushState({}, '', next === 'home' ? '/' : `/${next}`);
@@ -282,17 +297,10 @@ function App() {
             <section className="mega-businesses">
               <h2>{t.forBusiness}</h2>
               <div className="mega-business-grid">
-                {businesses.map((key, index) => (
+                {businesses.map((key) => (
                   <button className="mega-image-link" key={key} onClick={() => openBusiness(key)}>
                     <img
-                      src={
-                        [
-                          '/brand/solutions/pro-cafe.webp',
-                          '/brand/solutions/hotel.webp',
-                          '/brand/collection/coffee-1.webp',
-                          '/brand/solutions/equipment.webp',
-                        ][index]
-                      }
+                      src={businessImages[key]}
                       alt=""
                     />
                     <span>
@@ -321,7 +329,7 @@ function App() {
                     ? 'Подберите свой кофе'
                     : 'Find your coffee'}
               </button>
-              {categoryKeys.slice(0, 5).map((key) => (
+              {categoryKeys.slice(0, 4).map((key) => (
                 <button
                   className="mega-text-link"
                   key={key}
@@ -336,7 +344,7 @@ function App() {
             </section>
             <section className="mega-menu-column">
               <h2>{t.menuTea}</h2>
-              {categoryKeys.slice(5, 6).map((key) => (
+              {categoryKeys.slice(4, 5).map((key) => (
                 <button
                   className="mega-text-link"
                   key={key}
@@ -351,7 +359,7 @@ function App() {
             </section>
             <section className="mega-menu-column">
               <h2>{t.menuChocolate}</h2>
-              {categoryKeys.slice(6, 7).map((key) => (
+              {categoryKeys.slice(5, 6).map((key) => (
                 <button
                   className="mega-text-link"
                   key={key}
@@ -366,7 +374,7 @@ function App() {
             </section>
             <section className="mega-menu-column">
               <h2>{t.menuSweets}</h2>
-              {categoryKeys.slice(7, 8).map((key) => (
+              {categoryKeys.slice(6, 7).map((key) => (
                 <button
                   className="mega-text-link"
                   key={key}
@@ -381,7 +389,7 @@ function App() {
             </section>
             <section className="mega-menu-column">
               <h2>{t.menuAccessories}</h2>
-              {categoryKeys.slice(8).map((key) => (
+              {categoryKeys.slice(7).map((key) => (
                 <button
                   className="mega-text-link"
                   key={key}
@@ -574,6 +582,7 @@ function App() {
       />
     ),
     commitments: <CommitmentsPage lang={lang} onContact={() => go('contact')} />,
+    partners: <PartnersPage t={t} lang={lang} onContact={() => go('contact')} />,
     story: <StoryPage t={t} lang={lang} onNavigate={go} />,
     armenia: <ArmeniaPage lang={lang} onNavigate={go} />,
     about: (
@@ -667,7 +676,7 @@ function App() {
         Skip to content
       </a>
       {header}
-      <main id="main-content" key={page}>
+      <main id="main-content" key={`${page}-${solution ?? ''}`}>
         {content[page]}
       </main>
       <SiteFooter
@@ -682,6 +691,14 @@ function App() {
           go('products');
         }}
       />
+      {showOpeningScreen && (
+        <div
+          className={`opening-screen${openingScreenLeaving ? ' is-leaving' : ''}`}
+          aria-hidden="true"
+        >
+          <img src="/brand/logos/logo2.png" alt="" />
+        </div>
+      )}
     </>
   );
 }

@@ -98,21 +98,23 @@
   display: inline-flex;
   align-items: center;
   gap: 14px;
-  min-height: 45px;
-  padding: 0 16px;
-  border: 0;
-  border-radius: 6px;
-  background: var(--red);
-  color: white;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid rgba(37, 4, 4, 0.14);
+  border-radius: 24px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.055em;
+  text-transform: none;
   cursor: pointer;
-  transition: background 0.18s ease;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 .solution-row-copy button:hover {
-  background: var(--red-hover);
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
 }
 .solution-row-copy button svg {
   width: 18px;
@@ -122,8 +124,24 @@
   transform: translateX(4px);
 }
 .solution-row-copy button:focus-visible {
+  outline: 2px solid var(--red);
   outline-offset: 4px;
 }
+.solutions-list + .buy-panel a {
+  min-width: min(330px, 100%);
+  border: 1px solid rgba(37, 4, 4, 0.14);
+  border-radius: 24px;
+  background: var(--paper);
+  color: var(--ink);
+  text-transform: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.solutions-list + .buy-panel a:hover {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+.solutions-list + .buy-panel a:hover svg { transform: translateX(4px); }
 .solution-row:nth-child(1) .solution-row-image {
   min-height: 450px;
 }

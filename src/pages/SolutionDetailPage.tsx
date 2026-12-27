@@ -1,4 +1,5 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { businessImages } from '../data';
 import type { Lang, Translations } from '../types';
 import { solutionChapters, solutionChapterTitles, solutionRange } from '../solution-copy';
 import './solution-detail.css';
@@ -63,7 +64,10 @@ export default function SolutionDetailPage({ t, lang, businesses, business, open
   return (
     <div className={`solution-detail-page solution-detail-${business}`}>
       <section className="solution-detail-hero">
-        <img src={imageFor[business] || imageFor.cafeRestaurant} alt="" />
+        <img
+          src={businessImages[business as keyof typeof businessImages] || imageFor[business] || imageFor.cafeRestaurant}
+          alt=""
+        />
         <div className="solution-detail-hero-copy">
           <h1>{title}</h1>
           <p>{t[`businessDetail_${business}`]}</p>

@@ -4,7 +4,6 @@ export const categoryKeys: Category[] = [
   'coffeeBeans',
   'ground',
   'filter',
-  'pods',
   'capsules',
   'tea',
   'chocolate',
@@ -18,7 +17,6 @@ export const categoryImages: Record<Category, string> = {
     'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_DK_250g_WhiteBG_Square.png?v=1756933417&width=900',
   filter:
     'https://www.cafesrichardgeorgia.com/cdn/shop/files/rooibos-fruits-rouges-bio-x24-lrdc_shopify_1024.png?v=1770301707&width=900',
-  pods: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_Rouge_1kg_WhiteBG_Square.png?v=1756933001&width=900',
   capsules:
     'https://www.cafesrichardgeorgia.com/cdn/shop/files/cafes-richard-intense_capsules_shopify_1024.png?v=1770308797&width=900',
   tea: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/Camomille_WhiteBG.png?v=1756929379&width=900',
@@ -35,6 +33,12 @@ export const businesses = [
   'coffeeShop',
   'workplace',
 ] as const;
+export const businessImages: Record<(typeof businesses)[number], string> = {
+  cafeRestaurant: '/brand/yerevan-posts/cafe.jpg',
+  hotel: '/brand/editorial/cafe-breakfast.jpg',
+  coffeeShop: '/brand/yerevan-posts/window.jpg',
+  workplace: '/brand/solutions/hotel.webp',
+};
 export const pages: Page[] = [
   'home',
   'about',
@@ -49,4 +53,5 @@ export const pages: Page[] = [
   'solutions',
   'contact',
   'commitments',
+  'partners',
 ];

@@ -13,7 +13,7 @@ export default function AboutNavigation({ lang, t, onNavigate, mobile = false }:
   const groups: { title: string; links: [Page, string][] }[] = [
     { title: t.aboutUs, links: [['about', a.about], ['story', t.story], ['commitments', a.commitments]] },
     { title: t.menuRetail, links: [['retail', a.retail], ['coffee-academy', a['coffee-academy']]] },
-    { title: t.menuWorld, links: [['international', a.international], ['armenia', editorialCopy[lang].communityLabel]] },
+    { title: t.menuWorld, links: [['international', a.international], ['armenia', editorialCopy[lang].communityLabel], ['partners', t.partners]] },
   ];
 
   if (mobile) {

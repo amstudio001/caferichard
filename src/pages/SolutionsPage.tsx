@@ -1,14 +1,8 @@
 import { ArrowRight } from 'lucide-react';
 import { BuyPanel } from '../components/PageSections';
+import { businessImages } from '../data';
 import type { Translations } from '../types';
 import './solutions.css';
-
-const businessImages = [
-  '/brand/solutions/pro-cafe.webp',
-  '/brand/solutions/hotel.webp',
-  '/brand/collection/coffee-1.webp',
-  '/brand/solutions/equipment.webp',
-];
 
 type Props = {
   t: Translations;
@@ -27,10 +21,10 @@ export default function SolutionsPage({ t, businesses, onOpenBusiness }: Props) 
         <p className="solutions-intro-copy">{t.solutionsIntro}</p>
       </section>
       <section className="solutions-list" aria-label={t.forBusiness}>
-        {businesses.map((key, index) => (
+        {businesses.map((key) => (
           <article className="solution-row" id={key} key={key}>
             <div className="solution-row-image">
-              <img src={businessImages[index]} alt="" loading="lazy" />
+              <img src={businessImages[key as keyof typeof businessImages]} alt="" loading="lazy" />
             </div>
             <div className="solution-row-copy">
               <h2>{t[key]}</h2>

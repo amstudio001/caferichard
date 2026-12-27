@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, RotateCcw } from 'lucide-react';
 import type { Lang } from '../types';
-import { coffeeMatchSignals, coffeeSelection } from '../coffee-products';
+import { coffeeSelection } from '../coffee-products';
 import './find-your-coffee.css';
 
 type Taste = 'balanced' | 'strong' | 'mild';
@@ -33,11 +33,10 @@ export default function FindCoffeePage({ lang, onBrowse }: { lang: Lang; onBrows
   ][step] as (Taste | Flavour | Method)[];
   const selected = [answers.taste, answers.flavour, answers.method][step];
   const results = useMemo(() => coffeeSelection.map((product) => {
-    const signals = coffeeMatchSignals(product);
-    const tasteMatch = Boolean(answers.taste && signals.taste === answers.taste);
-    const flavourMatch = Boolean(answers.flavour && signals.flavours.includes(answers.flavour));
-    return { product, signals, tasteMatch, flavourMatch, score: Number(tasteMatch) + Number(flavourMatch) };
-  }).filter((item) => item.score > 0).sort((a, b) => b.score - a.score), [answers]);
+    const tasteMatch = Boolean(answers.taste && product.taste === answers.taste);
+    const flavourMatch = Boolean(answers.flavour && product.flavours.some((flavour) => flavour === answers.flavour));
+    return { product, tasteMatch, flavourMatch };
+  }).filter((item) => item.tasteMatch && item.flavourMatch), [answers]);
 
   const answerKey = (key: string) => key as keyof typeof t.choices;
   const displayProduct = (item: (typeof results)[number], index: number) => (
@@ -48,7 +47,7 @@ export default function FindCoffeePage({ lang, onBrowse }: { lang: Lang; onBrows
         <h3>{item.product.name}</h3>
         <p className="fyc-product-description">{item.product.origin} · {item.product.roast}</p>
         <p className="fyc-why-label">{t.why}</p>
-        <ul>{item.tasteMatch && <li>{t.matchedTaste(t.choices[item.signals.taste as Taste])}</li>}{item.flavourMatch && <li>{t.matchedFlavour(t.choices[answers.flavour as Flavour])}</li>}</ul>
+        <ul>{item.tasteMatch && <li>{t.matchedTaste(t.choices[answers.taste as Taste])}</li>}{item.flavourMatch && <li>{t.matchedFlavour(t.choices[answers.flavour as Flavour])}</li>}</ul>
         <button type="button" className="fyc-text-link" onClick={onBrowse}>{t.catalogue}<ArrowRight aria-hidden="true" /></button>
       </div>
     </article>

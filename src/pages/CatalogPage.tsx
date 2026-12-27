@@ -36,7 +36,6 @@ const headingCopy = {
       'Signature blends',
       'Ground coffee',
       'Filter collection',
-      'Coffee pods',
       'Coffee capsules',
       'Tea & herbal infusions',
       'Chocolate & gourmet drinks',
@@ -47,7 +46,6 @@ const headingCopy = {
       'Specialty coffees',
       'Ground coffee',
       'Filter coffee',
-      'Espresso pods',
       'Premium capsules',
       'Tea for every moment',
       'A chocolate pause',
@@ -60,7 +58,6 @@ const headingCopy = {
       'Ֆիրմային խառնուրդներ',
       'Աղացած սուրճ',
       'Ֆիլտրով սուրճ',
-      'Սուրճի պոդեր',
       'Սուրճի պարկուճներ',
       'Թեյ և բուսական թեյեր',
       'Շոկոլադ և շոկոլադե ըմպելիքներ',
@@ -71,7 +68,6 @@ const headingCopy = {
       'Հատուկ սուրճեր',
       'Աղացած սուրճ',
       'Ֆիլտրով սուրճ',
-      'Էսպրեսսո պոդեր',
       'Պրեմիում կապսուլներ',
       'Թեյ՝ յուրաքանչյուր պահի համար',
       'Շոկոլադե դադար',
@@ -84,7 +80,6 @@ const headingCopy = {
       'Фирменные купажи',
       'Молотый кофе',
       'Фильтр-кофе',
-      'Кофейные поды',
       'Кофейные капсулы',
       'Чай и травяные сборы',
       'Шоколад и напитки',
@@ -95,7 +90,6 @@ const headingCopy = {
       'Особенные сорта кофе',
       'Молотый кофе',
       'Фильтр-кофе',
-      'Эспрессо-поды',
       'Премиальные капсулы',
       'Чай для любого момента',
       'Шоколадная пауза',
@@ -183,7 +177,7 @@ export default function CatalogPage({
           <div className="coffee-selection-grid" ref={coffeeGridRef}>
             {products.map((product) => (
               <article className="coffee-product-card" key={`${product.category}-${product.name}`}>
-                <div className="coffee-product-image">
+                <div className={`coffee-product-image${product.category === 'tea' && product.image.startsWith('https://') ? ' is-tea' : ''}`}>
                   <img src={product.image} alt={product.name} loading="lazy" />
                   <div className="coffee-product-reveal" aria-hidden="true">
                     <span>{product.profile}</span>
