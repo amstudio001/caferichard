@@ -16,7 +16,7 @@ const imageFor: Record<string, string> = {
 
 const sectionImages: Record<string, [string, string, string]> = {
   cafeRestaurant: ['/brand/editorial/cafe-breakfast.jpg', '/brand/yerevan-posts/details.jpg', '/brand/yerevan-posts/espresso.jpg'],
-  hotel: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-07/Hotel_visuel_1.jpg.webp?h=af76b5b1&itok=hRAYRSFX', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-12/cafe-seminaire_0.jpg.webp?h=9d96f97f&itok=mg3Jpmdf', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-10/Formation_Cafe_Paris.png.webp?h=f02b0fd3&itok=2GI4iJuw'],
+  hotel: ['/brand/yerevan-posts/hotel-guest-journey.jpg', '/brand/yerevan-posts/hotel-equipment.jpg', '/brand/yerevan-posts/hotel-lobby.jpg'],
   bakery: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-09/cafe_boulangerie.jpg.webp?h=a5696314&itok=CqUdfN8B', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-08/Ambiance%20avec%20Gobelet%20en%20carton.jpg.webp?h=fc0531fb&itok=jWytGfFe', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-10/Formations_SCA_Barista_Paris.PNG.webp?h=131b3b72&itok=8mVlCqVA'],
   coffeeShop: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/coffee-shop.jpg.webp?h=7f23fc06&itok=X4oXBx3K', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-11/2025_V4_BDG_ZOOM5_377_%C2%A9NURRA_BD_0.jpg.webp?h=53f9eb72&itok=2Fyl9O6i', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/barista-coffee-shop.jpg.webp?h=7f23fc06&itok=U3-pY1mb'],
   workplace: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-07/Bureau_LRDC_Carmen%20Barea.jpg.webp?h=4b9486ae&itok=gLquscxm', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-08/Pause_cafe_bureau_2.jpg.webp?h=5d5b1249&itok=K0thqczV', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2026-01/cafeteria_corner_cafe.jpg.webp?h=9d96f97f&itok=2y_jJqdk'],
@@ -26,7 +26,7 @@ const sectionImages: Record<string, [string, string, string]> = {
 
 const rangeImageFor: Record<string, string> = {
   cafeRestaurant: '/brand/yerevan-posts/range.jpg',
-  hotel: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/Caf%C3%A9%20Rendez-vous%20%281%29.png.webp?h=c35ab9d9&itok=9zdLzX3Z',
+  hotel: '/brand/yerevan-posts/hotel-range.jpg',
   bakery: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/cafe_boulangerie_vae.jpg.webp?h=57024e64&itok=TXq2P6Ss',
   coffeeShop: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2026-01/chemex_0.png.webp?h=57024e64&itok=HLZHfSRa',
   workplace: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-08/Massaya.png.webp?h=c35ab9d9&itok=5KoOzpN9',
