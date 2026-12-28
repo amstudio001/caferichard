@@ -18,6 +18,7 @@ export type Category =
   | 'ground'
   | 'filter'
   | 'capsules'
+  | 'pods'
   | 'tea'
   | 'chocolate'
   | 'sweets'

@@ -18,11 +18,11 @@ const sectionImages: Record<string, [string, string, string]> = {
   cafeRestaurant: ['/brand/editorial/cafe-breakfast.jpg', '/brand/yerevan-posts/details.jpg', '/brand/yerevan-posts/espresso.jpg'],
   hotel: ['/brand/yerevan-posts/journey.jpg', '/brand/yerevan-posts/hotel-equipment.jpg', '/brand/yerevan-posts/hotel-lobby.jpg'],
   bakery: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-09/cafe_boulangerie.jpg.webp?h=a5696314&itok=CqUdfN8B', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-08/Ambiance%20avec%20Gobelet%20en%20carton.jpg.webp?h=fc0531fb&itok=jWytGfFe', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-10/Formations_SCA_Barista_Paris.PNG.webp?h=131b3b72&itok=8mVlCqVA'],
-  coffeeShop: ['/brand/yerevan-posts/specialty-coffee.jpg', '/brand/yerevan-posts/Extraction.jpg', '/brand/yerevan-posts/process.jpg'],
+  coffeeShop: ['/brand/yerevan-posts/drop-coffee.jpg', '/brand/yerevan-posts/machine-coffee.jpg', '/brand/yerevan-posts/process.jpg'],
   workplace: [
-    'https://cdn.uc.assets.prezly.com/112a6751-7ab2-4492-a19d-5c0b7d6831fd/-/format/auto/Nescafe%CC%81%20Corner%20%281%29.jpg',
-    'https://zoomzen-affiliation-media.s3.eu-west-3.amazonaws.com/cafe/guide-machine-cafe-bureau.webp',
-    'https://www.pfeiffer-innenausbau.de/files/theme/img/leistungen/servicestationen/Servicestationen-Kaffeebars_6.jpg'
+    '/brand/yerevan-posts/coffee-break.webp',
+    '/brand/yerevan-posts/pause-office.webp',
+    '/brand/yerevan-posts/barista.jpg'
   ],
   healthcare: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/distribution-cafe-hopital.jpg.webp?h=9d96f97f&itok=NNETGJXE', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/cafe-filtre-collectivite.jpg.webp?h=9d96f97f&itok=Az2o_Ed7', 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-12/cafeteria-cafe-ecole.jpg.webp?h=9d96f97f&itok=ldFS9yTC'],
   tailorMade: ['https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-12/2025_tricycle_cr_face_085-c-nurra_bd.jpg.webp?h=2992ba0a&itok=ZFo2U5rQ', 'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-11/2025_piaggio_cr_geste1_25-c-nurra_bd.jpg.webp?h=04308ebd&itok=OoVnMRY9', 'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-12/2025_nano_cr_biais-228-c-nurra_bd-1_1.jpg.webp?h=062b1aad&itok=JaSyINww'],
@@ -33,7 +33,7 @@ const rangeImageFor: Record<string, string> = {
   hotel: '/brand/yerevan-posts/range-hotel.jpg',
   bakery: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/cafe_boulangerie_vae.jpg.webp?h=57024e64&itok=TXq2P6Ss',
   coffeeShop: '/brand/catalog/dk.jpg',
-  workplace: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-08/Massaya.png.webp?h=c35ab9d9&itok=5KoOzpN9',
+  workplace: '/brand/yerevan-posts/cups.jpg',
   healthcare: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-12/cafeteria-cafe-ecole.jpg.webp?h=9d96f97f&itok=ldFS9yTC',
   tailorMade: 'https://www.cafesrichard.fr/sites/default/files/styles/460x460/public/2025-09/Perle_noir_solutions.png.webp?h=c35ab9d9&itok=MHkg12xV',
 };

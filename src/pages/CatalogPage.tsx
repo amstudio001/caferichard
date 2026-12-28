@@ -37,6 +37,7 @@ const headingCopy = {
       'Ground coffee',
       'Filter collection',
       'Coffee capsules',
+      'Coffee pods',
       'Tea & herbal infusions',
       'Chocolate & gourmet drinks',
       'Sweet treats',
@@ -47,6 +48,7 @@ const headingCopy = {
       'Ground coffee',
       'Filter coffee',
       'Premium capsules',
+      'Coffee pods',
       'Tea for every moment',
       'A chocolate pause',
       'Little indulgences',
@@ -59,6 +61,7 @@ const headingCopy = {
       'Աղացած սուրճ',
       'Ֆիլտրով սուրճ',
       'Սուրճի պարկուճներ',
+      'Սուրճի փոդեր',
       'Թեյ և բուսական թեյեր',
       'Շոկոլադ և շոկոլադե ըմպելիքներ',
       'Քաղցր հյուրասիրություն',
@@ -69,6 +72,7 @@ const headingCopy = {
       'Աղացած սուրճ',
       'Ֆիլտրով սուրճ',
       'Պրեմիում կապսուլներ',
+      'Սուրճի փոդեր',
       'Թեյ՝ յուրաքանչյուր պահի համար',
       'Շոկոլադե դադար',
       'Քաղցր պահեր',
@@ -81,6 +85,7 @@ const headingCopy = {
       'Молотый кофе',
       'Фильтр-кофе',
       'Кофейные капсулы',
+      'Кофейные поды',
       'Чай и травяные сборы',
       'Шоколад и напитки',
       'Сладости к кофе',
@@ -91,6 +96,7 @@ const headingCopy = {
       'Молотый кофе',
       'Фильтр-кофе',
       'Премиальные капсулы',
+      'Кофейные поды',
       'Чай для любого момента',
       'Шоколадная пауза',
       'Небольшие радости',
@@ -177,7 +183,7 @@ export default function CatalogPage({
           <div className="coffee-selection-grid" ref={coffeeGridRef}>
             {products.map((product) => (
               <article className="coffee-product-card" key={`${product.category}-${product.name}`}>
-                <div className={`coffee-product-image${product.category === 'tea' && product.image.startsWith('https://') ? ' is-tea' : ''}`}>
+                <div className={`coffee-product-image${product.category === 'tea' && product.image.startsWith('https://') ? ' is-tea' : ''}${product.category === 'filter' ? ' is-filter' : ''}`}>
                   <img src={product.image} alt={product.name} loading="lazy" decoding="async" />
                   <div className="coffee-product-reveal" aria-hidden="true">
                     <span>{product.profile}</span>

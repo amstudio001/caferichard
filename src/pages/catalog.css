@@ -450,6 +450,10 @@
   padding: 18px;
   object-fit: contain;
 }
+.coffee-product-image.is-filter img {
+  padding: 24px;
+  object-fit: contain;
+}
 .coffee-product-reveal {
   position: absolute;
   inset: 0;

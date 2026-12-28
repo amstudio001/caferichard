@@ -184,7 +184,10 @@
   object-position: center 58%;
 }
 .solution-detail-coffeeShop .solution-detail-hero > img {
-  object-position: center 52%;
+  object-position: center 50%;
+}
+.solution-detail-cafeRestaurant .solution-detail-hero > img {
+  object-position: center 28%;
 }
 .solution-detail-workplace .solution-detail-hero-copy {
   background: var(--detail-wine);
@@ -276,6 +279,16 @@
 }
 .solution-detail-coffeeShop .solution-chapter:nth-child(3) .solution-chapter-image img {
   object-position: center 35%;
+}
+.solution-detail-coffeeShop .solution-chapter:nth-child(2) .solution-chapter-image img {
+  object-fit: cover;
+  object-position: center 58%;
+}
+.solution-detail-coffeeShop .solution-chapter:nth-child(2) .solution-chapter-image {
+  aspect-ratio: 1.08;
+}
+.solution-detail-workplace .solution-chapter:nth-child(1) .solution-chapter-image img {
+  object-position: 90% center;
 }
 .solution-detail-page .solution-chapter-image::after,
 .solution-detail-page .solution-chapter:nth-child(1) .solution-chapter-image::after {

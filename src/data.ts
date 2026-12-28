@@ -5,6 +5,7 @@ export const categoryKeys: Category[] = [
   'ground',
   'filter',
   'capsules',
+  'pods',
   'tea',
   'chocolate',
   'sweets',
@@ -19,6 +20,7 @@ export const categoryImages: Record<Category, string> = {
     'https://www.cafesrichardgeorgia.com/cdn/shop/files/rooibos-fruits-rouges-bio-x24-lrdc_shopify_1024.png?v=1770301707&width=900',
   capsules:
     'https://www.cafesrichardgeorgia.com/cdn/shop/files/cafes-richard-intense_capsules_shopify_1024.png?v=1770308797&width=900',
+  pods: '/brand/catalog/decafeine2.jpg',
   tea: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/Camomille_WhiteBG.png?v=1756929379&width=900',
   chocolate:
     'https://www.cafesrichardgeorgia.com/cdn/shop/collections/looks-cool-lets-add-parisian-cham.png?v=1756313265&width=900',
@@ -34,10 +36,10 @@ export const businesses = [
   'workplace',
 ] as const;
 export const businessImages: Record<(typeof businesses)[number], string> = {
-  cafeRestaurant: '/brand/yerevan-posts/cafe.jpg',
-  hotel: '/brand/yerevan-posts/hotel.webp',
-  coffeeShop: '/brand/yerevan-posts/window.jpg',
-  workplace: 'https://cdn.uc.assets.prezly.com/112a6751-7ab2-4492-a19d-5c0b7d6831fd/-/format/auto/Nescafe%CC%81%20Corner%20%281%29.jpg',
+  cafeRestaurant: '/brand/yerevan-posts/interior.jpg',
+  hotel: '/brand/yerevan-posts/hotel-main.webp',
+  coffeeShop: '/brand/yerevan-posts/extereir.jpg',
+  workplace: '/brand/yerevan-posts/workplace.webp',
 };
 export const pages: Page[] = [
   'home',

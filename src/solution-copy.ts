@@ -166,7 +166,6 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Rouge Richard', detail: 'A balanced, aromatic espresso, French roasted for a distinctive flavour and a long finish.' },
         { name: 'Florio', detail: 'A powerful, smooth espresso in the Italian tradition, with chocolate notes and toasted flavours.' },
         { name: 'Flor Fina', detail: 'A generous Arabica blend combining sweetness, smoothness, subtle aromas and a long finish.' },
-        { name: 'Massaya', detail: 'A full-bodied, velvety coffee from organic terroirs of the Americas, with subtle woody notes.' },
       ],
       note: '',
       servicesTitle: 'Dedicated services',
@@ -235,7 +234,6 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
       title: 'A considered office coffee break',
       intro: 'Shape a welcoming office coffee service with freshly roasted coffee, reliable machines, tea, herbal infusions, gourmet drinks and practical coffee-corner concepts.',
       entries: [
-        { name: 'Massaya', detail: 'A full-bodied, velvety blend from organic terroirs in the Americas, with subtle woody notes.' },
         { name: 'Espresso pods and capsules', detail: 'The French page presents a selection of espresso pods and capsule formats for office break spaces.' },
         { name: 'Coffee corner', detail: 'A dedicated station concept designed around automatic coffee equipment and the workplace layout.' },
         { name: 'Tea and gourmet drinks', detail: 'The range shown includes tea and herbal infusions, chocolate drinks and other workplace break options.' },
@@ -294,7 +292,6 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Rouge Richard', detail: 'Հավասարակշռված, բուրավետ էսպրեսսո՝ ֆրանսիական բովմամբ և երկարատև համով։' },
         { name: 'Florio', detail: 'Իտալական ավանդույթի հզոր ու նուրբ էսպրեսսո՝ շոկոլադի և բոված նոտաներով։' },
         { name: 'Flor Fina', detail: 'Արաբիկայի առատ խառնուրդ՝ քաղցրությամբ, նրբությամբ և երկարատև ավարտով։' },
-        { name: 'Massaya', detail: 'Ամերիկայի օրգանական տարածաշրջանների լիահամ, թավշյա սուրճ՝ մեղմ փայտային նոտաներով։' },
       ],
       note: '',
       servicesTitle: 'Մասնագիտական աջակցություն',
@@ -363,7 +360,6 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
       title: 'Սուրճի ընդմիջում աշխատավայրում',
       intro: 'Աշխատավայրում կարելի է ստեղծել հարմարավետ սուրճի ծառայություն՝ թարմ բոված սուրճով, հուսալի սարքերով, թեյով, բուսական թուրմերով, հատուկ ըմպելիքներով և գործնական սուրճի անկյուններով։',
       entries: [
-        { name: 'Massaya', detail: 'Ամերիկայի օրգանական տարածաշրջանների լիահամ, թավշյա խառնուրդ՝ մեղմ փայտային նոտաներով։' },
         { name: 'Էսպրեսսո պոդեր և կապսուլաներ', detail: 'Ֆրանսիական էջում գրասենյակային ընդմիջման համար ներկայացված են էսպրեսսո պոդերի ու կապսուլաների ընտրանի։' },
         { name: 'Սուրճի անկյուն', detail: 'Ավտոմատ սուրճի սարքերի և աշխատավայրի դասավորության համար նախատեսված կայանի գաղափար։' },
         { name: 'Թեյ և շոկոլադե ըմպելիքներ', detail: 'Ցուցադրված տեսականին ներառում է թեյ, բուսական թուրմեր, շոկոլադե և այլ ըմպելիքներ։' },
@@ -422,7 +418,6 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
         { name: 'Rouge Richard', detail: 'Сбалансированный ароматный эспрессо французской обжарки с выразительным вкусом и долгим послевкусием.' },
         { name: 'Florio', detail: 'Мощный, мягкий эспрессо в итальянской традиции с шоколадными и обжаренными нотами.' },
         { name: 'Flor Fina', detail: 'Щедрый купаж арабики, сочетающий сладость, мягкость, тонкий аромат и долгое послевкусие.' },
-        { name: 'Massaya', detail: 'Плотный бархатистый кофе из органических терруаров Америки с деликатными древесными нотами.' },
       ],
       note: '',
       servicesTitle: 'Профессиональная поддержка',
@@ -491,7 +486,6 @@ export const solutionRange: Record<Lang, Record<string, RangeContent>> = {
       title: 'Продуманная кофейная пауза в офисе',
       intro: 'Продуманная офисная кофейная зона объединяет свежую обжарку, надёжные кофемашины, чай, травяные настои, специальные напитки и удобные решения для команды.',
       entries: [
-        { name: 'Massaya', detail: 'Плотный бархатистый купаж из органических терруаров Америки с деликатными древесными нотами.' },
         { name: 'Эспрессо-поды и капсулы', detail: 'На французской странице представлены поды и капсульные форматы для офисных зон отдыха.' },
         { name: 'Кофейный уголок', detail: 'Концепция станции с учётом автоматических кофемашин и планировки рабочего пространства.' },
         { name: 'Чай и кофейные напитки', detail: 'В представленной линейке есть чай, травяные настои, шоколадные и другие напитки.' },

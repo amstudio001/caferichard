@@ -131,7 +131,7 @@ export const copy: Record<Lang, Record<string, string>> = {
       'The form is not connected to an Armenia submission service yet. Your information has not been sent.',
     backTop: 'BACK TO TOP',
     categoryNames:
-      'Coffee beans|Ground coffee|Filter coffee|Coffee capsules|Tea and herbal tea|Chocolate and gourmet drinks|Sweet treats|Tableware and accessories',
+      'Coffee beans|Ground coffee|Filter coffee|Coffee capsules|Coffee pods|Tea and herbal tea|Chocolate and gourmet drinks|Sweet treats|Tableware and accessories',
     menuOpen: 'Open navigation',
     menuClose: 'Close navigation',
   },
@@ -264,7 +264,7 @@ export const copy: Record<Lang, Record<string, string>> = {
     sendNote: 'Հարցումների ուղարկման ծառայությունը դեռ միացված չէ։ Ձեր տվյալները չեն ուղարկվել։',
     backTop: 'ՎԵՐԵՎ',
     categoryNames:
-      'Սուրճի հատիկներ|Աղացած սուրճ|Ֆիլտրով սուրճ|Սուրճի պարկուճներ|Թեյ և բուսական թուրմեր|Շոկոլադ և շոկոլադե ըմպելիքներ|Քաղցրավենիք|Սպասք և աքսեսուարներ',
+      'Սուրճի հատիկներ|Աղացած սուրճ|Ֆիլտրով սուրճ|Սուրճի պարկուճներ|Սուրճի փոդեր|Թեյ և բուսական թուրմեր|Շոկոլադ և շոկոլադե ըմպելիքներ|Քաղցրավենիք|Սպասք և աքսեսուարներ',
     menuOpen: 'Բացել ընտրացանկը',
     menuClose: 'Փակել ընտրացանկը',
   },
@@ -397,7 +397,7 @@ export const copy: Record<Lang, Record<string, string>> = {
     sendNote: 'Сервис отправки запросов пока не подключён. Ваши данные не отправлены.',
     backTop: 'НАВЕРХ',
     categoryNames:
-      'Кофе в зёрнах|Молотый кофе|Фильтр-кофе|Кофейные капсулы|Чай и травяные настои|Шоколад и напитки|Сладости|Посуда и аксессуары',
+      'Кофе в зёрнах|Молотый кофе|Фильтр-кофе|Кофейные капсулы|Кофейные поды|Чай и травяные настои|Шоколад и напитки|Сладости|Посуда и аксессуары',
     menuOpen: 'Открыть меню',
     menuClose: 'Закрыть меню',
   },

@@ -15,5 +15,4 @@ export const coffeeSelection: readonly CoffeeSelection[] = [
   { name: 'Florio', image: '/brand/catalog/florio4.jpg', origin: 'Italian-style espresso', roast: 'Powerful · Smooth · Chocolate · Toasted', taste: 'strong', flavours: ['chocolate'] },
   { name: 'Crema d’Oro', image: '/brand/catalog/cremadoro.jpg', origin: 'Arabica & Robusta · Italian-style espresso', roast: 'Full-bodied · Smooth', taste: 'strong', flavours: [] },
   { name: 'Colombia Supremo', image: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_Colombie_500g_WhiteBG_Square.png?v=1756932754&width=900', origin: 'Huila · Colombia', roast: 'Apricot · Milk chocolate', flavours: ['fruity', 'chocolate'] },
-  { name: 'Sumatra Orang Utan', image: 'https://www.cafesrichardgeorgia.com/cdn/shop/files/CafesRichard_Sumatra_500g_WhiteBG_Square.png?v=1763509094&width=900', origin: 'Gayo Highlands', roast: 'Full-bodied · Dried fruit', taste: 'strong', flavours: ['fruity'] },
 ] as const;

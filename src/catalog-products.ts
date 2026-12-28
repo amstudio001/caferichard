@@ -21,27 +21,20 @@ export const catalogProducts: CatalogProduct[] = [
   })),
   {
     category: 'coffeeBeans',
-    name: 'Solela',
-    image: '/brand/catalog/solela.jpg',
-    profile: 'Cafés Richard coffee',
-    detail: 'Coffee beans',
-  },
-  {
-    category: 'coffeeBeans',
     name: 'Réserve',
     image: '/brand/catalog/reserve.jpg',
     profile: 'Cafés Richard coffee',
     detail: 'Coffee beans',
   },
   {
-    category: 'coffeeBeans',
+    category: 'capsules',
     name: 'Classique',
     image: '/brand/catalog/clasique2.jpg',
     profile: 'Cafés Richard coffee',
     detail: 'Coffee beans',
   },
   {
-    category: 'filter',
+    category: 'ground',
     name: 'DK Richard',
     image: '/brand/catalog/dk.jpg',
     profile: 'Cafés Richard coffee',
@@ -62,14 +55,7 @@ export const catalogProducts: CatalogProduct[] = [
     detail: 'Ground coffee',
   },
   {
-    category: 'ground',
-    name: 'Hazelnut Moka',
-    image: '/brand/catalog/hazelnutmoka.jpg',
-    profile: 'Cafés Richard coffee',
-    detail: 'Ground coffee',
-  },
-  {
-    category: 'capsules',
+    category: 'pods',
     name: 'Espresso Décaféiné',
     image: '/brand/catalog/decafeine2.jpg',
     profile: 'Cafés Richard coffee',
@@ -83,7 +69,7 @@ export const catalogProducts: CatalogProduct[] = [
     detail: 'Delicate · Floral · Spicy',
   },
   {
-    category: 'ground',
+    category: 'coffeeBeans',
     name: 'Mexico Altura',
     image:
       'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-12/mexique-altura.png.webp?h=23c67ca6&itok=g4EywYll',
@@ -91,7 +77,7 @@ export const catalogProducts: CatalogProduct[] = [
     detail: 'Honey · Delicate · Slightly tangy',
   },
   {
-    category: 'ground',
+    category: 'coffeeBeans',
     name: 'Sumatra Orang Utan',
     image:
       'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-11/sumatra.png.webp?h=23c67ca6&itok=PNKpv_wF',
@@ -99,7 +85,7 @@ export const catalogProducts: CatalogProduct[] = [
     detail: 'Full-bodied · Dried fruit',
   },
   {
-    category: 'ground',
+    category: 'coffeeBeans',
     name: 'Rouge Richard · Ground',
     image: '/brand/catalog/rouge.jpg',
     profile: 'Ground coffee · 250 g',
@@ -114,52 +100,19 @@ export const catalogProducts: CatalogProduct[] = [
     detail: '48 pre-filled filters · 75 g coffee',
   },
   {
-    category: 'filter',
-    name: 'Plantation Filter Coffee',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-07/cafe_bio%20equit_plantations.png.webp?h=a15471a7&itok=Q9Lm_wPS',
-    profile: '80% Arabica · Organic · Fairtrade',
-    detail: '48 pre-filled filters · 75 g coffee',
-  },
-  {
-    category: 'filter',
-    name: 'Select Filter Coffee',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-07/PR%C3%89-DOS%C3%89S%20Select.png.webp?h=060fccfc&itok=Oj0YZqdO',
-    profile: '70% Arabica',
-    detail: '48 pre-filled filters · 75 g coffee',
-  },
-  {
-    category: 'filter',
-    name: 'Tradition Filter Coffee',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-07/PR%C3%89-DOS%C3%89S%20Tradition.png.webp?h=060fccfc&itok=CVCJM5pc',
-    profile: '50% Arabica',
-    detail: '48 pre-filled filters · 75 g coffee',
-  },
-  {
-    category: 'capsules',
-    name: 'Espresso N°1',
-    image:
-      'https://www.cafesrichardgeorgia.com/cdn/shop/files/cafes-richard-equilibre_capsules_shopify_1024.png?v=1770313760&width=900',
-    profile: 'Round & balanced',
-    detail: 'Arabica with a hint of Robusta · Box of 24',
-  },
-  {
-    category: 'capsules',
-    name: 'Espresso Intense N°3',
-    image:
-      'https://www.cafesrichardgeorgia.com/cdn/shop/files/cafes-richard-intense_capsules_shopify_1024.png?v=1770308797&width=900',
-    profile: 'Strength · Richness',
-    detail: 'High-altitude coffees · Box of 24',
-  },
-  {
     category: 'capsules',
     name: 'Espresso Velouté N°8',
     image: '/brand/catalog/veloute.jpg',
     profile: 'Rainforest Alliance certified',
     detail: 'Arabica · Balanced · Slightly tangy',
   },
+  ...(['capsule1', 'capsule3', 'capsule6', 'capsule8'] as const).map((name) => ({
+    category: 'capsules' as const,
+    name: `Capsule ${name.replace('capsule', '')}`,
+    image: `/brand/yerevan-posts/${name}.webp`,
+    profile: 'Cafés Richard capsules',
+    detail: 'Coffee capsules',
+  })),
   {
     category: 'tea',
     name: 'Thé vert et maté - Détox',
@@ -273,38 +226,6 @@ export const catalogProducts: CatalogProduct[] = [
     detail: 'Hot chocolate powder · 1 kg',
   },
   {
-    category: 'chocolate',
-    name: 'Chocolate Ground Dark Van Houten',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2026-09/ground-dark-chocolate_0.png.webp?h=0616addd&itok=8hBY-6Ui',
-    profile: 'Fairtrade · 64% cocoa',
-    detail: 'Rich aroma · Roasted cocoa notes',
-  },
-  {
-    category: 'sweets',
-    name: 'Richard Chocolate Square',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-12/vignette-produit.png.webp?h=23c67ca6&itok=Iy4tJ78G',
-    profile: '70% cocoa',
-    detail: 'Dark chocolate · Organic & Fairtrade version available',
-  },
-  {
-    category: 'sweets',
-    name: 'Pearls Trio',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-08/Perles%20Assorties.png.webp?h=060fccfc&itok=T92AJsC5',
-    profile: 'Light & crispy',
-    detail: 'Chocolate-coated cereal · White chocolate · Caramel',
-  },
-  {
-    category: 'sweets',
-    name: 'Mini Marshmallow Bear',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-07/MINI-OURSON%20%282%29.png.webp?h=060fccfc&itok=4Nj66SZr',
-    profile: 'Sweet & gooey',
-    detail: 'Soft marshmallow coated in milk chocolate',
-  },
-  {
     category: 'sweets',
     name: 'Mini Brownie',
     image:
@@ -327,30 +248,6 @@ export const catalogProducts: CatalogProduct[] = [
       'https://www.cafesrichard.fr/sites/default/files/styles/237x327/public/2025-12/madeleine.png.webp?h=23c67ca6&itok=s7VIeOi6',
     profile: 'Sweet & indulgent',
     detail: 'Traditional French recipe',
-  },
-  {
-    category: 'tableware',
-    name: 'Cafés Richard Coffee Cups',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/704x528/public/2025-07/Tasse%20expresso%20taupe%20souc%20jaune_Carmen.jpg.webp?h=021347c1&itok=0xh_o7ou',
-    profile: 'Zinc · Florio · Barista · Slim',
-    detail: 'Espresso · Double espresso · Cappuccino',
-  },
-  {
-    category: 'tableware',
-    name: 'Glassware Collection',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-08/Verre%20cocktail_Matcha%20latte.jpg.webp?h=a79f4e11&itok=hw01Unl0',
-    profile: 'Coffee · Tea · Cocktail glasses',
-    detail: 'Designed for hot and iced drinks',
-  },
-  {
-    category: 'tableware',
-    name: 'Take-away Cups',
-    image:
-      'https://www.cafesrichard.fr/sites/default/files/styles/528x704/public/2025-10/Cafeaemporter.png.webp?h=caf8773d&itok=-halRMeJ',
-    profile: 'Hot & cold drinks',
-    detail: 'Recyclable cardboard cups · Three sizes',
   },
   ...(['IMG_7863', 'IMG_7864', 'IMG_7865', 'IMG_7866', 'IMG_7867', 'IMG_7868', 'IMG_7870'] as const).map((file, index) => ({
     category: 'tableware' as const,
